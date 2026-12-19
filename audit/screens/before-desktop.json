@@ -1,0 +1,153 @@
+{
+  "url": "http://127.0.0.1:3125/",
+  "width": 1440,
+  "height": 900,
+  "frames": [
+    {
+      "time": 2995,
+      "animations": [
+        [
+          "settle",
+          "scene",
+          2200
+        ],
+        [
+          "appear",
+          "titleGroup",
+          1000
+        ],
+        [
+          "appear",
+          "heroBase",
+          950
+        ],
+        [
+          "appear",
+          "heroFoot",
+          950
+        ],
+        [
+          "float",
+          "[object SVGAnimatedString]",
+          2800
+        ],
+        [
+          "pan",
+          "",
+          "auto"
+        ]
+      ]
+    },
+    {
+      "time": 6408,
+      "animations": [
+        [
+          "settle",
+          "scene",
+          2200
+        ],
+        [
+          "appear",
+          "titleGroup",
+          1000
+        ],
+        [
+          "appear",
+          "heroBase",
+          950
+        ],
+        [
+          "appear",
+          "heroFoot",
+          950
+        ],
+        [
+          "float",
+          "[object SVGAnimatedString]",
+          2800
+        ],
+        [
+          "pan",
+          "",
+          "auto"
+        ]
+      ]
+    },
+    {
+      "time": 7515,
+      "animations": [
+        [
+          "settle",
+          "scene",
+          2200
+        ],
+        [
+          "appear",
+          "titleGroup",
+          1000
+        ],
+        [
+          "appear",
+          "heroBase",
+          950
+        ],
+        [
+          "appear",
+          "heroFoot",
+          950
+        ],
+        [
+          "float",
+          "[object SVGAnimatedString]",
+          2800
+        ],
+        [
+          "pan",
+          "",
+          "auto"
+        ]
+      ]
+    },
+    {
+      "time": 11400,
+      "animations": [
+        [
+          "settle",
+          "scene",
+          2200
+        ],
+        [
+          "appear",
+          "titleGroup",
+          1000
+        ],
+        [
+          "appear",
+          "heroBase",
+          950
+        ],
+        [
+          "appear",
+          "heroFoot",
+          950
+        ],
+        [
+          "float",
+          "[object SVGAnimatedString]",
+          2800
+        ],
+        [
+          "pan",
+          "",
+          "auto"
+        ]
+      ]
+    }
+  ],
+  "final": {
+    "height": 14043,
+    "width": 1440,
+    "images": 33,
+    "missing": []
+  }
+}

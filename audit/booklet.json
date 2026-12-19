@@ -1,0 +1,326 @@
+{
+  "files": {
+    "Crown-Brochure.pdf": 69,
+    "Crown_Brochure_AW_120525_.pdf": 68,
+    "Floor Plan Crown Booklet 7.0-compressed.pdf": 49,
+    "Floor_Plan_Crown_Booklet_180425.pdf": 44
+  },
+  "sheets": [
+    {
+      "page": 3,
+      "sourceRasterMatch": true
+    },
+    {
+      "page": 4,
+      "sourceRasterMatch": true
+    },
+    {
+      "page": 5,
+      "sourceRasterMatch": true,
+      "tower": "T1",
+      "type": "Floor layouts",
+      "detail": "5th"
+    },
+    {
+      "page": 6,
+      "sourceRasterMatch": true,
+      "tower": "T1",
+      "type": "Floor layouts",
+      "detail": "6th, 9th, 12th, 15th, 18th, 21st, 24th and 27th"
+    },
+    {
+      "page": 7,
+      "sourceRasterMatch": true,
+      "tower": "T1",
+      "type": "Floor layouts",
+      "detail": "7th, 10th, 13th, 16th, 19th, 22nd, 25th and 28th"
+    },
+    {
+      "page": 8,
+      "sourceRasterMatch": true,
+      "tower": "T1",
+      "type": "Floor layouts",
+      "detail": "8th, 11th, 14th, 17th, 20th, 23rd and 26th"
+    },
+    {
+      "page": 9,
+      "sourceRasterMatch": true,
+      "tower": "T1",
+      "type": "3 BHK \u00b7 2 toilets",
+      "label": "Unit A",
+      "detail": "WING 1 H Unit Type A \u2022 3BHK + 2T Type A Carpet Area ~ 981 sq ft Balcony Area ~ 53 sq ft CROWN | 15 N TW1 Bedroom Toi"
+    },
+    {
+      "page": 10,
+      "sourceRasterMatch": true,
+      "tower": "T1",
+      "type": "3 BHK \u00b7 2 toilets",
+      "label": "Unit B",
+      "detail": "WING 1 H Unit Type B \u2022 3BHK + 2T Type B Carpet Area ~ 1022 sq ft Balcony Area ~ 50 sq ft CROWN | 17 N Verandah Bedro"
+    },
+    {
+      "page": 11,
+      "sourceRasterMatch": true,
+      "tower": "T1",
+      "type": "3 BHK \u00b7 2 toilets",
+      "label": "Unit C",
+      "detail": "WING 1 H Unit Type C \u2022 3BHK + 2T Type C Carpet Area ~ 1017 sq ft Balcony Area ~ 50 sq ft CROWN | 19 N Living/Dining "
+    },
+    {
+      "page": 12,
+      "sourceRasterMatch": true,
+      "tower": "T1",
+      "type": "3 BHK \u00b7 2 toilets",
+      "label": "Unit D",
+      "detail": "WING 1 H Unit Type D \u2022 3BHK + 2T Type D Carpet Area ~ 981 sq ft Balcony Area ~ 53 sq ft CROWN | 21 N Bedroom Bedroom"
+    },
+    {
+      "page": 13,
+      "sourceRasterMatch": true,
+      "tower": "T2",
+      "type": "Floor layouts",
+      "detail": "5th"
+    },
+    {
+      "page": 14,
+      "sourceRasterMatch": true,
+      "tower": "T2",
+      "type": "Floor layouts",
+      "detail": "6th, 9th, 12th, 15th, 18th, 21st, 24th and 27th"
+    },
+    {
+      "page": 15,
+      "sourceRasterMatch": true,
+      "tower": "T2",
+      "type": "Floor layouts",
+      "detail": "7th, 10th, 13th, 16th, 19th, 22nd, 25th and 28th"
+    },
+    {
+      "page": 16,
+      "sourceRasterMatch": true,
+      "tower": "T2",
+      "type": "Floor layouts",
+      "detail": "8th, 11th, 14th, 17th, 20th, 23rd and 26th"
+    },
+    {
+      "page": 17,
+      "sourceRasterMatch": true,
+      "tower": "T2",
+      "type": "3 BHK \u00b7 2 toilets",
+      "label": "Unit A",
+      "detail": "WING 2 I Unit Type A \u2022 3BHK + 2T Type A Carpet Area ~ 981 sq ft Balcony Area ~ 53 sq ft CROWN | 31 N Bedroom Toilet "
+    },
+    {
+      "page": 18,
+      "sourceRasterMatch": true,
+      "tower": "T2",
+      "type": "3 BHK \u00b7 3 toilets",
+      "label": "Unit B",
+      "detail": "WING 2 I Unit Type B \u2022 3BHK + 3T Type B Carpet Area ~ 1151 sq ft Balcony Area ~ 53 sq ft CROWN | 33 N A.C. Ledge 13'"
+    },
+    {
+      "page": 19,
+      "sourceRasterMatch": true,
+      "tower": "T2",
+      "type": "3 BHK \u00b7 3 toilets",
+      "label": "Unit C",
+      "detail": "WING 2 I Unit Type C \u2022 3BHK + 3T Type C Carpet Area ~ 1145 sq ft Balcony Area ~ 53 sq ft CROWN | 35 N 13'-0\" x10'-0\""
+    },
+    {
+      "page": 20,
+      "sourceRasterMatch": true,
+      "tower": "T2",
+      "type": "3 BHK \u00b7 2 toilets",
+      "label": "Unit D",
+      "detail": "WING 2 I Unit Type D \u2022 3BHK + 2T Type D Carpet Area ~ 981 sq ft Balcony Area ~ 53 sq ft N CROWN | 37 Bedroom Bedroom"
+    },
+    {
+      "page": 21,
+      "sourceRasterMatch": true,
+      "tower": "T3",
+      "type": "Floor layouts",
+      "detail": "5th"
+    },
+    {
+      "page": 22,
+      "sourceRasterMatch": true,
+      "tower": "T3",
+      "type": "Floor layouts",
+      "detail": "6th, 9th, 12th, 15th, 18th, 21st, 24th and 27th"
+    },
+    {
+      "page": 23,
+      "sourceRasterMatch": true,
+      "tower": "T3",
+      "type": "Floor layouts",
+      "detail": "7th, 10th, 13th, 16th, 19th, 22nd, 25th and 28th"
+    },
+    {
+      "page": 24,
+      "sourceRasterMatch": true,
+      "tower": "T3",
+      "type": "Floor layouts",
+      "detail": "8th, 11th, 14th, 17th, 20th, 23rd and 26th"
+    },
+    {
+      "page": 25,
+      "sourceRasterMatch": true,
+      "tower": "T3",
+      "type": "3 BHK \u00b7 2 toilets",
+      "label": "Unit A",
+      "detail": "WING 3 J Unit Type A \u2022 3BHK + 2T Type A Carpet Area ~ 981 sq ft Balcony Area ~ 53 sq ft CROWN | 47 N Bedroom Toilet "
+    },
+    {
+      "page": 26,
+      "sourceRasterMatch": true,
+      "tower": "T3",
+      "type": "3 BHK \u00b7 2 toilets",
+      "label": "Unit B",
+      "detail": "WING 3 J Unit Type B \u2022 3BHK + 2T Type B Carpet Area ~ 1022 sq ft Balcony Area ~ 50 sq ft CROWN | 49 N Verandah Bedro"
+    },
+    {
+      "page": 27,
+      "sourceRasterMatch": true,
+      "tower": "T3",
+      "type": "3 BHK \u00b7 2 toilets",
+      "label": "Unit C",
+      "detail": "WING 3 J Unit Type C \u2022 3BHK + 2T Type C Carpet Area ~ 1017 sq ft Balcony Area ~ 50 sq ft CROWN | 51 N Living/Dining "
+    },
+    {
+      "page": 28,
+      "sourceRasterMatch": true,
+      "tower": "T3",
+      "type": "3 BHK \u00b7 2 toilets",
+      "label": "Unit D",
+      "detail": "WING 3 J Unit Type D \u2022 3BHK + 2T Type D Carpet Area ~ 981 sq ft Balcony Area ~ 53 sq ft CROWN | 53 N Bedroom Bedroom"
+    },
+    {
+      "page": 29,
+      "sourceRasterMatch": true,
+      "tower": "T4",
+      "type": "Floor layouts",
+      "detail": "1st"
+    },
+    {
+      "page": 30,
+      "sourceRasterMatch": true,
+      "tower": "T4",
+      "type": "Floor layouts",
+      "detail": "2nd, 5th, 8th, 11th, 14th, 17th, 20th, 23rd and 26th"
+    },
+    {
+      "page": 31,
+      "sourceRasterMatch": true,
+      "tower": "T4",
+      "type": "Floor layouts",
+      "detail": "3rd, 6th, 9th, 12th, 15th, 18th, 21st, 24th and 27th"
+    },
+    {
+      "page": 32,
+      "sourceRasterMatch": true,
+      "tower": "T4",
+      "type": "Floor layouts",
+      "detail": "4th, 7th, 10th, 13th, 16th, 19th, 22nd, 25th and 28th"
+    },
+    {
+      "page": 33,
+      "sourceRasterMatch": true,
+      "tower": "T4",
+      "type": "4 BHK \u00b7 4 toilets",
+      "label": "Unit A",
+      "detail": "WING 4 K Unit Type A \u2022 4BHK + 4T Type A Carpet Area ~ 1411 sq ft Balcony Area ~ 79 sq ft CROWN | 63 N Living/ Dining"
+    },
+    {
+      "page": 34,
+      "sourceRasterMatch": true,
+      "tower": "T4",
+      "type": "4 BHK \u00b7 3 toilets",
+      "label": "Unit B",
+      "detail": "WING 4 K Unit Type B \u2022 4BHK + 3T Type B Carpet Area ~ 1325 sq ft Balcony Area ~ 67 sq ft CROWN | 65 N Bedroom Toilet"
+    },
+    {
+      "page": 35,
+      "sourceRasterMatch": true,
+      "tower": "T4",
+      "type": "4 BHK \u00b7 3 toilets",
+      "label": "Unit C",
+      "detail": "WING 4 K Unit Type C \u2022 4BHK + 3T Type C Carpet Area ~ 1392 sq ft Balcony Area ~ 75 sq ft N CROWN | 67 C Bedroom Util"
+    },
+    {
+      "page": 36,
+      "sourceRasterMatch": true,
+      "tower": "T5",
+      "type": "Floor layouts",
+      "detail": "5th"
+    },
+    {
+      "page": 37,
+      "sourceRasterMatch": true,
+      "tower": "T5",
+      "type": "Floor layouts",
+      "detail": "6th, 9th, 12th, 15th, 18th, 21st, 24th, 27th and 30th"
+    },
+    {
+      "page": 38,
+      "sourceRasterMatch": true,
+      "tower": "T5",
+      "type": "Floor layouts",
+      "detail": "7th, 10th, 13th, 16th, 19th, 22nd, 25th and 28th"
+    },
+    {
+      "page": 39,
+      "sourceRasterMatch": true,
+      "tower": "T5",
+      "type": "Floor layouts",
+      "detail": "8th, 11th, 14th, 17th, 20th, 23rd, 26th and 29th"
+    },
+    {
+      "page": 40,
+      "sourceRasterMatch": true,
+      "tower": "T5",
+      "type": "3 BHK \u00b7 3 toilets",
+      "label": "Unit A",
+      "detail": "WING 5 L Unit Type A \u2022 3BHK + 3T Type A Carpet Area ~ 1003 sq ft Balcony Area ~ 43 sq ft CROWN | 77 N Triple Height "
+    },
+    {
+      "page": 41,
+      "sourceRasterMatch": true,
+      "tower": "T5",
+      "type": "4 BHK \u00b7 3 toilets",
+      "label": "Unit B",
+      "detail": "WING 5 L Unit Type B \u2022 4BHK + 3T Type B Carpet Area ~ 1348 sq ft Balcony Area ~ 159 sq ft CROWN | 79 N 13'-1\"x 3'-11"
+    },
+    {
+      "page": 42,
+      "sourceRasterMatch": true,
+      "tower": "T5",
+      "type": "5 BHK \u00b7 4 toilets",
+      "label": "Unit C",
+      "detail": "WING 5 L Unit Type C \u2022 5BHK + 4T Type C Carpet Area ~ 1671 sq ft Balcony Area ~ 86 sq ft CROWN | 81 N 13'-7\"x 3'-11\""
+    },
+    {
+      "page": 43,
+      "sourceRasterMatch": true,
+      "tower": "T5",
+      "type": "4 BHK \u00b7 3 toilets",
+      "label": "Unit D",
+      "detail": "WING 5 L Unit Type D \u2022 4BHK + 3T Type D Carpet Area ~ 1291 sq ft Balcony Area ~ 79 sq ft CROWN | 83 N Triple Height "
+    },
+    {
+      "page": 44,
+      "sourceRasterMatch": true,
+      "tower": "T5",
+      "type": "3 BHK \u00b7 3 toilets",
+      "label": "Unit E",
+      "detail": "WING 5 L Unit Type E \u2022 3BHK + 3T Type E Carpet Area ~ 1027 sq ft Balcony Area ~ 53 sq ft CROWN | 85 N 10'-8\" 11'-0\" "
+    },
+    {
+      "page": 45,
+      "sourceRasterMatch": true,
+      "tower": "T5",
+      "type": "3 BHK \u00b7 3 toilets",
+      "label": "Unit F",
+      "detail": "WING 5 L Unit Type F \u2022 3BHK + 3T Type F Carpet Area ~ 953 sq ft Balcony Area ~ 43 sq ft N CROWN | 87 Triple Height T"
+    }
+  ]
+}

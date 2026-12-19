@@ -1,0 +1,233 @@
+{
+  "url": "https://udyatt.com/",
+  "width": 1440,
+  "height": 900,
+  "frames": [
+    {
+      "time": 2974,
+      "animations": [
+        [
+          "blingPulse",
+          "play-btn",
+          1500
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-6",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-2",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-3",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-4",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-5",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-7",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-8",
+          2000
+        ],
+        [
+          "pulse",
+          "chat-float-btn",
+          2500
+        ]
+      ]
+    },
+    {
+      "time": 6584,
+      "animations": [
+        [
+          "transform",
+          "owl-stage",
+          800
+        ],
+        [
+          "transform",
+          "owl-stage",
+          800
+        ],
+        [
+          "blingPulse",
+          "play-btn",
+          1500
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-6",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-2",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-3",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-4",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-5",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-7",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-8",
+          2000
+        ],
+        [
+          "pulse",
+          "chat-float-btn",
+          2500
+        ]
+      ]
+    },
+    {
+      "time": 7731,
+      "animations": [
+        [
+          "transform",
+          "owl-stage",
+          800
+        ],
+        [
+          "blingPulse",
+          "play-btn",
+          1500
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-6",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-2",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-3",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-4",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-5",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-7",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-8",
+          2000
+        ],
+        [
+          "pulse",
+          "chat-float-btn",
+          2500
+        ]
+      ]
+    },
+    {
+      "time": 11871,
+      "animations": [
+        [
+          "transform",
+          "owl-stage",
+          800
+        ],
+        [
+          "blingPulse",
+          "play-btn",
+          1500
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-6",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-2",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-3",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-4",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-5",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-7",
+          2000
+        ],
+        [
+          "popAnimation",
+          "location-marker marker-8",
+          2000
+        ],
+        [
+          "pulse",
+          "chat-float-btn",
+          2500
+        ]
+      ]
+    }
+  ],
+  "final": {
+    "height": 10877,
+    "width": 8588,
+    "images": 220,
+    "missing": []
+  }
+}

@@ -1,0 +1,904 @@
+{
+  "Aug1": {
+    "width": 2250,
+    "height": 2250,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "Aug2": {
+    "width": 2250,
+    "height": 2250,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "Dec1": {
+    "width": 800,
+    "height": 340,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Dec2": {
+    "width": 360,
+    "height": 773,
+    "widths": [
+      360
+    ]
+  },
+  "Dec3": {
+    "width": 800,
+    "height": 337,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Dec4": {
+    "width": 800,
+    "height": 340,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Dec5": {
+    "width": 800,
+    "height": 339,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Dec6": {
+    "width": 800,
+    "height": 340,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Dec7": {
+    "width": 800,
+    "height": 337,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Dec8": {
+    "width": 800,
+    "height": 340,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Jan1": {
+    "width": 800,
+    "height": 340,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Jan2": {
+    "width": 800,
+    "height": 340,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Jan3": {
+    "width": 800,
+    "height": 340,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Jan4": {
+    "width": 800,
+    "height": 340,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Jan5": {
+    "width": 800,
+    "height": 340,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Jan6": {
+    "width": 392,
+    "height": 259,
+    "widths": [
+      392
+    ]
+  },
+  "Jan7": {
+    "width": 800,
+    "height": 340,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Jan8": {
+    "width": 800,
+    "height": 340,
+    "widths": [
+      640,
+      800
+    ]
+  },
+  "Nov1": {
+    "width": 1080,
+    "height": 1923,
+    "widths": [
+      640,
+      1080
+    ]
+  },
+  "Nov2": {
+    "width": 1080,
+    "height": 2295,
+    "widths": [
+      640,
+      1080
+    ]
+  },
+  "Nov3": {
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "Nov4": {
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "Nov5": {
+    "width": 1920,
+    "height": 802,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "Nov6": {
+    "width": 1920,
+    "height": 802,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "Nov7": {
+    "width": 1920,
+    "height": 802,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "Nov8": {
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "arrival": {
+    "width": 1299,
+    "height": 762,
+    "widths": [
+      640,
+      1280,
+      1299
+    ]
+  },
+  "banner": {
+    "width": 1921,
+    "height": 818,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "banquet": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "basketball": {
+    "width": 1828,
+    "height": 846,
+    "widths": [
+      640,
+      1280,
+      1828
+    ]
+  },
+  "bbq": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "business": {
+    "width": 469,
+    "height": 287,
+    "widths": [
+      469
+    ]
+  },
+  "cafe": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "dawn": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "elevation": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "exercise": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "fitness": {
+    "width": 1828,
+    "height": 846,
+    "widths": [
+      640,
+      1280,
+      1828
+    ]
+  },
+  "games": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "garden": {
+    "width": 1829,
+    "height": 1128,
+    "widths": [
+      640,
+      1280,
+      1829
+    ]
+  },
+  "gym": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "hero": {
+    "width": 1828,
+    "height": 828,
+    "widths": [
+      640,
+      1280,
+      1828
+    ]
+  },
+  "kids": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "kitchen": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "lawn": {
+    "width": 1829,
+    "height": 846,
+    "widths": [
+      640,
+      1280,
+      1829
+    ]
+  },
+  "library": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "living": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "locality": {
+    "width": 762,
+    "height": 569,
+    "widths": [
+      640,
+      762
+    ]
+  },
+  "lounge": {
+    "width": 916,
+    "height": 566,
+    "widths": [
+      640,
+      916
+    ]
+  },
+  "panorama": {
+    "width": 1878,
+    "height": 879,
+    "widths": [
+      640,
+      1280,
+      1878
+    ]
+  },
+  "pickleball": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "plan-10": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-11": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-12": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-13": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-14": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-15": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-16": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-17": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-18": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-19": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-20": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-21": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-22": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-23": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-24": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-25": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-26": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-27": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-28": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-29": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-3": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-30": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-31": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-32": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-33": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-34": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-35": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-36": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-37": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-38": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-39": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-4": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-40": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-41": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-42": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-43": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-44": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-45": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-5": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-6": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-7": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-8": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "plan-9": {
+    "width": 2620,
+    "height": 1612,
+    "widths": [
+      640,
+      1280,
+      2620
+    ]
+  },
+  "play": {
+    "width": 1829,
+    "height": 846,
+    "widths": [
+      640,
+      1280,
+      1829
+    ]
+  },
+  "pool": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "seniors": {
+    "width": 1828,
+    "height": 846,
+    "widths": [
+      640,
+      1280,
+      1828
+    ]
+  },
+  "skywalk": {
+    "width": 1829,
+    "height": 1129,
+    "widths": [
+      640,
+      1280,
+      1829
+    ]
+  },
+  "terrace": {
+    "width": 916,
+    "height": 566,
+    "widths": [
+      640,
+      916
+    ]
+  },
+  "treetop": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "volleyball": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  },
+  "walk": {
+    "width": 1828,
+    "height": 846,
+    "widths": [
+      640,
+      1280,
+      1828
+    ]
+  },
+  "wetlands": {
+    "width": 1829,
+    "height": 1129,
+    "widths": [
+      640,
+      1280,
+      1829
+    ]
+  },
+  "yoga": {
+    "width": 1836,
+    "height": 1223,
+    "widths": [
+      640,
+      1280,
+      1836
+    ]
+  }
+}

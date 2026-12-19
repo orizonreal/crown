@@ -1,0 +1,233 @@
+{
+  "url": "http://127.0.0.1:3125/",
+  "width": 1440,
+  "height": 900,
+  "frames": [
+    {
+      "time": 1315,
+      "animations": [
+        [
+          "rise",
+          "",
+          1550
+        ],
+        [
+          "appear",
+          "aquaview",
+          850
+        ],
+        [
+          "word",
+          "crownMark",
+          1350
+        ],
+        [
+          "rise",
+          "peak",
+          1550
+        ],
+        [
+          "appear",
+          "heroDetail",
+          950
+        ],
+        [
+          "appear",
+          "heroDetail",
+          950
+        ],
+        [
+          "appear",
+          "heroBase",
+          900
+        ],
+        [
+          "appear",
+          "heroFoot",
+          1000
+        ],
+        [
+          "float",
+          "[object SVGAnimatedString]",
+          2800
+        ],
+        [
+          "pan",
+          "",
+          "auto"
+        ]
+      ]
+    },
+    {
+      "time": 1957,
+      "animations": [
+        [
+          "rise",
+          "",
+          1550
+        ],
+        [
+          "appear",
+          "aquaview",
+          850
+        ],
+        [
+          "word",
+          "crownMark",
+          1350
+        ],
+        [
+          "rise",
+          "peak",
+          1550
+        ],
+        [
+          "appear",
+          "heroDetail",
+          950
+        ],
+        [
+          "appear",
+          "heroDetail",
+          950
+        ],
+        [
+          "appear",
+          "heroBase",
+          900
+        ],
+        [
+          "appear",
+          "heroFoot",
+          1000
+        ],
+        [
+          "float",
+          "[object SVGAnimatedString]",
+          2800
+        ],
+        [
+          "pan",
+          "",
+          "auto"
+        ]
+      ]
+    },
+    {
+      "time": 3093,
+      "animations": [
+        [
+          "rise",
+          "",
+          1550
+        ],
+        [
+          "appear",
+          "aquaview",
+          850
+        ],
+        [
+          "word",
+          "crownMark",
+          1350
+        ],
+        [
+          "rise",
+          "peak",
+          1550
+        ],
+        [
+          "appear",
+          "heroDetail",
+          950
+        ],
+        [
+          "appear",
+          "heroDetail",
+          950
+        ],
+        [
+          "appear",
+          "heroBase",
+          900
+        ],
+        [
+          "appear",
+          "heroFoot",
+          1000
+        ],
+        [
+          "float",
+          "[object SVGAnimatedString]",
+          2800
+        ],
+        [
+          "pan",
+          "",
+          "auto"
+        ]
+      ]
+    },
+    {
+      "time": 6953,
+      "animations": [
+        [
+          "rise",
+          "",
+          1550
+        ],
+        [
+          "appear",
+          "aquaview",
+          850
+        ],
+        [
+          "word",
+          "crownMark",
+          1350
+        ],
+        [
+          "rise",
+          "peak",
+          1550
+        ],
+        [
+          "appear",
+          "heroDetail",
+          950
+        ],
+        [
+          "appear",
+          "heroDetail",
+          950
+        ],
+        [
+          "appear",
+          "heroBase",
+          900
+        ],
+        [
+          "appear",
+          "heroFoot",
+          1000
+        ],
+        [
+          "float",
+          "[object SVGAnimatedString]",
+          2800
+        ],
+        [
+          "pan",
+          "",
+          "auto"
+        ]
+      ]
+    }
+  ],
+  "final": {
+    "height": 13394,
+    "width": 1440,
+    "images": 41,
+    "missing": []
+  }
+}

@@ -1,0 +1,3123 @@
+[
+  {
+    "url": "https://crown.sugamhomes.com/img/1-07.webp",
+    "local": "archive/img/1-07.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 2250,
+    "height": 2250,
+    "optimized": [
+      "public/media/Aug1-640.webp",
+      "public/media/Aug1-1280.webp",
+      "public/media/Aug1-1920.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/1-08.webp",
+    "local": "archive/img/1-08.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 2250,
+    "height": 2250,
+    "optimized": [
+      "public/media/Aug2-640.webp",
+      "public/media/Aug2-1280.webp",
+      "public/media/Aug2-1920.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities01.png",
+    "local": "archive/img/amenities01.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 62
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities02.png",
+    "local": "archive/img/amenities02.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 62
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities03.png",
+    "local": "archive/img/amenities03.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 61
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities04.png",
+    "local": "archive/img/amenities04.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 55
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities05.png",
+    "local": "archive/img/amenities05.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 61
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities06.png",
+    "local": "archive/img/amenities06.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 60
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities07.png",
+    "local": "archive/img/amenities07.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 70,
+    "height": 43
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities08.png",
+    "local": "archive/img/amenities08.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 54
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities09.png",
+    "local": "archive/img/amenities09.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 52
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities10.png",
+    "local": "archive/img/amenities10.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 61
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities11.png",
+    "local": "archive/img/amenities11.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 60
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities12.png",
+    "local": "archive/img/amenities12.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 60
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities13.png",
+    "local": "archive/img/amenities13.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 60
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities15.png",
+    "local": "archive/img/amenities15.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 59
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities16.png",
+    "local": "archive/img/amenities16.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 64
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities17.png",
+    "local": "archive/img/amenities17.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 60
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities18.png",
+    "local": "archive/img/amenities18.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 52
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities19.png",
+    "local": "archive/img/amenities19.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 61
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/amenities20.png",
+    "local": "archive/img/amenities20.png",
+    "category": "Amenity icons",
+    "section": "Amenities",
+    "status": "OK",
+    "width": 60,
+    "height": 59
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/ANI.png",
+    "local": "archive/img/ANI.png",
+    "category": "Press",
+    "section": "Media archive",
+    "status": "OK",
+    "width": 80,
+    "height": 80
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/apt%20view.png",
+    "local": "archive/img/apt view.png",
+    "category": "Architecture",
+    "section": "Overview",
+    "status": "OK",
+    "width": 1434,
+    "height": 504
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/banner-img.png",
+    "local": "archive/img/banner-img.png",
+    "category": "Banner",
+    "section": "Hero",
+    "status": "OK",
+    "width": 1921,
+    "height": 818,
+    "optimized": [
+      "public/media/banner-640.webp",
+      "public/media/banner-1280.webp",
+      "public/media/banner-1920.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/build_img.webp",
+    "local": "archive/img/build_img.webp",
+    "category": "Architecture",
+    "section": "Overview",
+    "status": "OK",
+    "width": 827,
+    "height": 426
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/close-btn.png",
+    "local": "archive/img/close-btn.png",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 29,
+    "height": 29
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/club-bg.webp",
+    "local": "archive/img/club-bg.webp",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 1920,
+    "height": 752
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/club-r-img.png",
+    "local": "archive/img/club-r-img.png",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 357,
+    "height": 288
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf",
+    "local": "archive/img/Crown_Brochure_AW_120525_.pdf",
+    "category": "Brochures",
+    "section": "Enquiry fulfilment",
+    "status": "OK"
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf",
+    "local": "archive/img/Crown-Brochure.pdf",
+    "category": "Brochures",
+    "section": "Enquiry fulfilment",
+    "status": "OK"
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Dec-25/crown%20(1).webp",
+    "local": "archive/img/crown-Dec-25/crown (1).webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 340,
+    "optimized": [
+      "public/media/Dec1-640.webp",
+      "public/media/Dec1-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Dec-25/crown%20(2).webp",
+    "local": "archive/img/crown-Dec-25/crown (2).webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 360,
+    "height": 773,
+    "optimized": [
+      "public/media/Dec2-360.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Dec-25/crown%20(3).webp",
+    "local": "archive/img/crown-Dec-25/crown (3).webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 337,
+    "optimized": [
+      "public/media/Dec3-640.webp",
+      "public/media/Dec3-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Dec-25/crown%20(4).webp",
+    "local": "archive/img/crown-Dec-25/crown (4).webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 340,
+    "optimized": [
+      "public/media/Dec4-640.webp",
+      "public/media/Dec4-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Dec-25/crown%20(5).webp",
+    "local": "archive/img/crown-Dec-25/crown (5).webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 339,
+    "optimized": [
+      "public/media/Dec5-640.webp",
+      "public/media/Dec5-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Dec-25/crown%20(6).webp",
+    "local": "archive/img/crown-Dec-25/crown (6).webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 340,
+    "optimized": [
+      "public/media/Dec6-640.webp",
+      "public/media/Dec6-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Dec-25/crown%20(7).webp",
+    "local": "archive/img/crown-Dec-25/crown (7).webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 337,
+    "optimized": [
+      "public/media/Dec7-640.webp",
+      "public/media/Dec7-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Dec-25/crown%20(8).webp",
+    "local": "archive/img/crown-Dec-25/crown (8).webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 340,
+    "optimized": [
+      "public/media/Dec8-640.webp",
+      "public/media/Dec8-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Jan-26/1.webp",
+    "local": "archive/img/crown-Jan-26/1.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 340,
+    "optimized": [
+      "public/media/Jan1-640.webp",
+      "public/media/Jan1-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Jan-26/2.webp",
+    "local": "archive/img/crown-Jan-26/2.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 340,
+    "optimized": [
+      "public/media/Jan2-640.webp",
+      "public/media/Jan2-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Jan-26/3.webp",
+    "local": "archive/img/crown-Jan-26/3.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 340,
+    "optimized": [
+      "public/media/Jan3-640.webp",
+      "public/media/Jan3-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Jan-26/4i.webp",
+    "local": "archive/img/crown-Jan-26/4i.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 340,
+    "optimized": [
+      "public/media/Jan4-640.webp",
+      "public/media/Jan4-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Jan-26/5.webp",
+    "local": "archive/img/crown-Jan-26/5.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 340,
+    "optimized": [
+      "public/media/Jan5-640.webp",
+      "public/media/Jan5-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Jan-26/6p.webp",
+    "local": "archive/img/crown-Jan-26/6p.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 392,
+    "height": 259,
+    "optimized": [
+      "public/media/Jan6-392.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Jan-26/7.webp",
+    "local": "archive/img/crown-Jan-26/7.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 340,
+    "optimized": [
+      "public/media/Jan7-640.webp",
+      "public/media/Jan7-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Jan-26/8.webp",
+    "local": "archive/img/crown-Jan-26/8.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 800,
+    "height": 340,
+    "optimized": [
+      "public/media/Jan8-640.webp",
+      "public/media/Jan8-800.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Nov-26/1.webp",
+    "local": "archive/img/crown-Nov-26/1.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 1080,
+    "height": 1923,
+    "optimized": [
+      "public/media/Nov1-640.webp",
+      "public/media/Nov1-1080.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Nov-26/2.webp",
+    "local": "archive/img/crown-Nov-26/2.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 1080,
+    "height": 2295,
+    "optimized": [
+      "public/media/Nov2-640.webp",
+      "public/media/Nov2-1080.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Nov-26/3.webp",
+    "local": "archive/img/crown-Nov-26/3.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 1920,
+    "height": 1440,
+    "optimized": [
+      "public/media/Nov3-640.webp",
+      "public/media/Nov3-1280.webp",
+      "public/media/Nov3-1920.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Nov-26/4.webp",
+    "local": "archive/img/crown-Nov-26/4.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 1920,
+    "height": 1440,
+    "optimized": [
+      "public/media/Nov4-640.webp",
+      "public/media/Nov4-1280.webp",
+      "public/media/Nov4-1920.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Nov-26/5.webp",
+    "local": "archive/img/crown-Nov-26/5.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 1920,
+    "height": 802,
+    "optimized": [
+      "public/media/Nov5-640.webp",
+      "public/media/Nov5-1280.webp",
+      "public/media/Nov5-1920.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Nov-26/6.webp",
+    "local": "archive/img/crown-Nov-26/6.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 1920,
+    "height": 802,
+    "optimized": [
+      "public/media/Nov6-640.webp",
+      "public/media/Nov6-1280.webp",
+      "public/media/Nov6-1920.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Nov-26/7.webp",
+    "local": "archive/img/crown-Nov-26/7.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 1920,
+    "height": 802,
+    "optimized": [
+      "public/media/Nov7-640.webp",
+      "public/media/Nov7-1280.webp",
+      "public/media/Nov7-1920.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/crown-Nov-26/8.webp",
+    "local": "archive/img/crown-Nov-26/8.webp",
+    "category": "Site progress",
+    "section": "Construction",
+    "status": "OK",
+    "width": 1920,
+    "height": 1440,
+    "optimized": [
+      "public/media/Nov8-640.webp",
+      "public/media/Nov8-1280.webp",
+      "public/media/Nov8-1920.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Crown-W-logo.png",
+    "local": "archive/img/Crown-W-logo.png",
+    "category": "Identity",
+    "section": "Header, team & footer",
+    "status": "OK",
+    "width": 80,
+    "height": 80,
+    "optimized": [
+      "public/media/Crown-W-logo.png"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/dailyhunt-icon.jpg",
+    "local": "archive/img/dailyhunt-icon.jpg",
+    "category": "Press",
+    "section": "Media archive",
+    "status": "OK",
+    "width": 1080,
+    "height": 1080
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/diamond.svg",
+    "local": "archive/img/diamond.svg",
+    "category": "Identity",
+    "section": "Header, team & footer",
+    "status": "OK",
+    "width": 77,
+    "height": 58
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/download-square-icon.svg",
+    "local": "archive/img/download-square-icon.svg",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/download-white-img.png",
+    "local": "archive/img/download-white-img.png",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 50,
+    "height": 50
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/enquire-now.png",
+    "local": "archive/img/enquire-now.png",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 25,
+    "height": 28
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/ext%20view.png",
+    "local": "archive/img/ext view.png",
+    "category": "Architecture",
+    "section": "Overview",
+    "status": "OK",
+    "width": 1375,
+    "height": 474
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/BBQ_PAVILION_LG.webp",
+    "local": "archive/img/Exterior/BBQ_PAVILION_LG.webp",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/bbq-640.webp",
+      "public/media/bbq-1280.webp",
+      "public/media/bbq-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/BBQ_PAVILION.jpg",
+    "local": "archive/img/Exterior/BBQ_PAVILION.jpg",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 468,
+    "height": 286
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/ELEVATION_TWILIGHT_LG.webp",
+    "local": "archive/img/Exterior/ELEVATION_TWILIGHT_LG.webp",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/elevation-640.webp",
+      "public/media/elevation-1280.webp",
+      "public/media/elevation-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/ELEVATION_TWILIGHT.jpg",
+    "local": "archive/img/Exterior/ELEVATION_TWILIGHT.jpg",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 468,
+    "height": 286
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/EXERCISE_PLAZA_DAWN_LG.webp",
+    "local": "archive/img/Exterior/EXERCISE_PLAZA_DAWN_LG.webp",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/exercise-640.webp",
+      "public/media/exercise-1280.webp",
+      "public/media/exercise-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/EXERCISE_PLAZA_DAWN.jpg",
+    "local": "archive/img/Exterior/EXERCISE_PLAZA_DAWN.jpg",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 468,
+    "height": 286
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/KIDSPLAY_AREA_TREETOP_WALK_LG.webp",
+    "local": "archive/img/Exterior/KIDSPLAY_AREA_TREETOP_WALK_LG.webp",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/kids-640.webp",
+      "public/media/kids-1280.webp",
+      "public/media/kids-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/KIDSPLAY_AREA_TREETOP_WALK.jpg",
+    "local": "archive/img/Exterior/KIDSPLAY_AREA_TREETOP_WALK.jpg",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 468,
+    "height": 286
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/PICKLEBALL_COURT_LG.webp",
+    "local": "archive/img/Exterior/PICKLEBALL_COURT_LG.webp",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/pickleball-640.webp",
+      "public/media/pickleball-1280.webp",
+      "public/media/pickleball-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/PICKLEBALL_COURT.jpg",
+    "local": "archive/img/Exterior/PICKLEBALL_COURT.jpg",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 468,
+    "height": 286
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/SWIMMING_POOL_LG.webp",
+    "local": "archive/img/Exterior/SWIMMING_POOL_LG.webp",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/pool-640.webp",
+      "public/media/pool-1280.webp",
+      "public/media/pool-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/SWIMMING_POOL.jpg",
+    "local": "archive/img/Exterior/SWIMMING_POOL.jpg",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 468,
+    "height": 286
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/TOTAL_TREETOP_WALK_LG.webp",
+    "local": "archive/img/Exterior/TOTAL_TREETOP_WALK_LG.webp",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/treetop-640.webp",
+      "public/media/treetop-1280.webp",
+      "public/media/treetop-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/TOTAL_TREETOP_WALK.jpg",
+    "local": "archive/img/Exterior/TOTAL_TREETOP_WALK.jpg",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 468,
+    "height": 286
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/VOLLEYBALL_COURT_LG.webp",
+    "local": "archive/img/Exterior/VOLLEYBALL_COURT_LG.webp",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/volleyball-640.webp",
+      "public/media/volleyball-1280.webp",
+      "public/media/volleyball-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/VOLLEYBALL_COURT.jpg",
+    "local": "archive/img/Exterior/VOLLEYBALL_COURT.jpg",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 468,
+    "height": 286
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/WATERBODY%20DAWN_LG.webp",
+    "local": "archive/img/Exterior/WATERBODY DAWN_LG.webp",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/dawn-640.webp",
+      "public/media/dawn-1280.webp",
+      "public/media/dawn-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Exterior/WATERBODY%20DAWN.jpg",
+    "local": "archive/img/Exterior/WATERBODY DAWN.jpg",
+    "category": "Exteriors",
+    "section": "Gallery & landscape",
+    "status": "OK",
+    "width": 468,
+    "height": 286
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/facebook.svg",
+    "local": "archive/img/facebook.svg",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 30,
+    "height": 30
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Floor_Plan_Crown_Booklet_180425.pdf",
+    "local": "archive/img/Floor_Plan_Crown_Booklet_180425.pdf",
+    "category": "Brochures",
+    "section": "Enquiry fulfilment",
+    "status": "OK"
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf",
+    "local": "archive/img/Floor Plan Crown Booklet 7.0-compressed.pdf",
+    "category": "Brochures",
+    "section": "Enquiry fulfilment",
+    "status": "OK"
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/footerimg.svg",
+    "local": "archive/img/footerimg.svg",
+    "category": "Identity",
+    "section": "Header, team & footer",
+    "status": "OK",
+    "width": 393,
+    "height": 103
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/head-logo01.png",
+    "local": "archive/img/head-logo01.png",
+    "category": "Identity",
+    "section": "Header, team & footer",
+    "status": "OK",
+    "width": 78,
+    "height": 50,
+    "optimized": [
+      "public/media/head-logo01.png"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/head-logo02.png",
+    "local": "archive/img/head-logo02.png",
+    "category": "Identity",
+    "section": "Header, team & footer",
+    "status": "OK",
+    "width": 67,
+    "height": 51,
+    "optimized": [
+      "public/media/head-logo02.png"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/head-logo03.png",
+    "local": "archive/img/head-logo03.png",
+    "category": "Identity",
+    "section": "Header, team & footer",
+    "status": "OK",
+    "width": 147,
+    "height": 17,
+    "optimized": [
+      "public/media/head-logo03.png"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/hero-crown-1280.webp",
+    "local": "archive/img/hero-crown-1280.webp",
+    "category": "Banner",
+    "section": "Hero",
+    "status": "OK",
+    "width": 1280,
+    "height": 545,
+    "optimized": [
+      "public/media/sky.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/hero-crown-1920.webp",
+    "local": "archive/img/hero-crown-1920.webp",
+    "category": "Banner",
+    "section": "Hero",
+    "status": "OK",
+    "width": 1920,
+    "height": 818
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/hero-crown-480.webp",
+    "local": "archive/img/hero-crown-480.webp",
+    "category": "Banner",
+    "section": "Hero",
+    "status": "OK",
+    "width": 480,
+    "height": 204
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/hero-crown-768.webp",
+    "local": "archive/img/hero-crown-768.webp",
+    "category": "Banner",
+    "section": "Hero",
+    "status": "OK",
+    "width": 768,
+    "height": 327
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/img-grp-bg.png",
+    "local": "archive/img/img-grp-bg.png",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 1920,
+    "height": 684
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/inn1.svg",
+    "local": "archive/img/inn1.svg",
+    "category": "Identity",
+    "section": "Header, team & footer",
+    "status": "OK",
+    "width": 120,
+    "height": 73
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/inn2.svg",
+    "local": "archive/img/inn2.svg",
+    "category": "Identity",
+    "section": "Header, team & footer",
+    "status": "OK",
+    "width": 132,
+    "height": 100
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/inn3.svg",
+    "local": "archive/img/inn3.svg",
+    "category": "Identity",
+    "section": "Header, team & footer",
+    "status": "OK",
+    "width": 238,
+    "height": 27
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/instagram.svg",
+    "local": "archive/img/instagram.svg",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 30,
+    "height": 30
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/BANQUET_LG.webp",
+    "local": "archive/img/Interior/BANQUET_LG.webp",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/banquet-640.webp",
+      "public/media/banquet-1280.webp",
+      "public/media/banquet-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/BANQUET.jpg",
+    "local": "archive/img/Interior/BANQUET.jpg",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 469,
+    "height": 287
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/BUSINESS_CENTRE.jpg",
+    "local": "archive/img/Interior/BUSINESS_CENTRE.jpg",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 469,
+    "height": 287
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/BUSINESS_CENTRE.webp",
+    "local": "archive/img/Interior/BUSINESS_CENTRE.webp",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 469,
+    "height": 287,
+    "optimized": [
+      "public/media/business-469.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/CAFE_AREA_LG.webp",
+    "local": "archive/img/Interior/CAFE_AREA_LG.webp",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/cafe-640.webp",
+      "public/media/cafe-1280.webp",
+      "public/media/cafe-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/CAFE_AREA.jpg",
+    "local": "archive/img/Interior/CAFE_AREA.jpg",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 469,
+    "height": 287
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/GAMES_ROOM_CAM_LG.webp",
+    "local": "archive/img/Interior/GAMES_ROOM_CAM_LG.webp",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/games-640.webp",
+      "public/media/games-1280.webp",
+      "public/media/games-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/GAMES_ROOM.jpg",
+    "local": "archive/img/Interior/GAMES_ROOM.jpg",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 469,
+    "height": 287
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/GYM_LG.webp",
+    "local": "archive/img/Interior/GYM_LG.webp",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/gym-640.webp",
+      "public/media/gym-1280.webp",
+      "public/media/gym-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/GYM.jpg",
+    "local": "archive/img/Interior/GYM.jpg",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 469,
+    "height": 287
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/KITCHEN_LG.webp",
+    "local": "archive/img/Interior/KITCHEN_LG.webp",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/kitchen-640.webp",
+      "public/media/kitchen-1280.webp",
+      "public/media/kitchen-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/KITCHEN.jpg",
+    "local": "archive/img/Interior/KITCHEN.jpg",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 469,
+    "height": 287
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/LIBRARY%20&%20KIDS_PLAY_AREA_LG.webp",
+    "local": "archive/img/Interior/LIBRARY & KIDS_PLAY_AREA_LG.webp",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/library-640.webp",
+      "public/media/library-1280.webp",
+      "public/media/library-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/LIBRARY%20&%20KIDS_PLAY_AREA.jpg",
+    "local": "archive/img/Interior/LIBRARY & KIDS_PLAY_AREA.jpg",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 469,
+    "height": 287
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/LIVING_ROOM_LG.webp",
+    "local": "archive/img/Interior/LIVING_ROOM_LG.webp",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/living-640.webp",
+      "public/media/living-1280.webp",
+      "public/media/living-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/LIVING_ROOM.jpg",
+    "local": "archive/img/Interior/LIVING_ROOM.jpg",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 469,
+    "height": 287
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/YOGA_LG.webp",
+    "local": "archive/img/Interior/YOGA_LG.webp",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 1836,
+    "height": 1223,
+    "optimized": [
+      "public/media/yoga-640.webp",
+      "public/media/yoga-1280.webp",
+      "public/media/yoga-1836.webp"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Interior/YOGA.jpg",
+    "local": "archive/img/Interior/YOGA.jpg",
+    "category": "Interiors",
+    "section": "Gallery & Sky Club",
+    "status": "OK",
+    "width": 469,
+    "height": 287
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/list-type.svg",
+    "local": "archive/img/list-type.svg",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 14,
+    "height": 14
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/master.jpg",
+    "local": "archive/img/master.jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 948,
+    "height": 575
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/phone.png",
+    "local": "archive/img/phone.png",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 20,
+    "height": 22
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/popup-logo.png",
+    "local": "archive/img/popup-logo.png",
+    "category": "Identity",
+    "section": "Header, team & footer",
+    "status": "OK",
+    "width": 156,
+    "height": 41,
+    "optimized": [
+      "public/media/popup-logo.png"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/purtiH.svg",
+    "local": "archive/img/purtiH.svg",
+    "category": "Identity",
+    "section": "Header, team & footer",
+    "status": "OK",
+    "width": 170,
+    "height": 19
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T1/Asset(1).jpg",
+    "local": "archive/img/T1/Asset(1).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T1/Asset(2).jpg",
+    "local": "archive/img/T1/Asset(2).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T1/Asset(3).jpg",
+    "local": "archive/img/T1/Asset(3).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T1/Asset(4).jpg",
+    "local": "archive/img/T1/Asset(4).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T1/Asset(5).jpg",
+    "local": "archive/img/T1/Asset(5).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T1/Asset(6).jpg",
+    "local": "archive/img/T1/Asset(6).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T1/Asset(7).jpg",
+    "local": "archive/img/T1/Asset(7).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T2/T2(1).jpg",
+    "local": "archive/img/T2/T2(1).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T2/T2(2).jpg",
+    "local": "archive/img/T2/T2(2).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T2/T2(3).jpg",
+    "local": "archive/img/T2/T2(3).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T2/T2(4).jpg",
+    "local": "archive/img/T2/T2(4).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T2/T2(5).jpg",
+    "local": "archive/img/T2/T2(5).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T2/T2(6).jpg",
+    "local": "archive/img/T2/T2(6).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T2/T2(7).jpg",
+    "local": "archive/img/T2/T2(7).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T3/T3(1).jpg",
+    "local": "archive/img/T3/T3(1).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T3/T3(2).jpg",
+    "local": "archive/img/T3/T3(2).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T3/T3(3).jpg",
+    "local": "archive/img/T3/T3(3).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T3/T3(4).jpg",
+    "local": "archive/img/T3/T3(4).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T3/T3(5).jpg",
+    "local": "archive/img/T3/T3(5).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T3/T3(6).jpg",
+    "local": "archive/img/T3/T3(6).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T3/T3(7).jpg",
+    "local": "archive/img/T3/T3(7).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T4/T4(1).jpg",
+    "local": "archive/img/T4/T4(1).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T4/T4(2).jpg",
+    "local": "archive/img/T4/T4(2).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T4/T4(3).jpg",
+    "local": "archive/img/T4/T4(3).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T4/T4(4).jpg",
+    "local": "archive/img/T4/T4(4).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T4/T4(5).jpg",
+    "local": "archive/img/T4/T4(5).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T4/T4(6).jpg",
+    "local": "archive/img/T4/T4(6).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T5/T5(1).jpg",
+    "local": "archive/img/T5/T5(1).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T5/T5(2).jpg",
+    "local": "archive/img/T5/T5(2).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T5/T5(3).jpg",
+    "local": "archive/img/T5/T5(3).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T5/T5(4).jpg",
+    "local": "archive/img/T5/T5(4).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T5/T5(5).jpg",
+    "local": "archive/img/T5/T5(5).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T5/T5(6).jpg",
+    "local": "archive/img/T5/T5(6).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T5/T5(7).jpg",
+    "local": "archive/img/T5/T5(7).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T5/T5(8).jpg",
+    "local": "archive/img/T5/T5(8).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/T5/T5(9).jpg",
+    "local": "archive/img/T5/T5(9).jpg",
+    "category": "Plans",
+    "section": "Floor plans",
+    "status": "OK",
+    "width": 700,
+    "height": 302
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/Teej-Logo.png",
+    "local": "archive/img/Teej-Logo.png",
+    "category": "Identity",
+    "section": "Header, team & footer",
+    "status": "OK",
+    "width": 549,
+    "height": 415,
+    "optimized": [
+      "public/media/Teej-Logo.png"
+    ]
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/the-print.jpg",
+    "local": "archive/img/the-print.jpg",
+    "category": "Press",
+    "section": "Media archive",
+    "status": "OK",
+    "width": 180,
+    "height": 180
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/vision-bg.png",
+    "local": "archive/img/vision-bg.png",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 1434,
+    "height": 520
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/whatsapp.png",
+    "local": "archive/img/whatsapp.png",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 28,
+    "height": 28
+  },
+  {
+    "url": "https://crown.sugamhomes.com/img/yt.svg",
+    "local": "archive/img/yt.svg",
+    "category": "Supporting graphic",
+    "section": "Source archive",
+    "status": "OK",
+    "width": 30,
+    "height": 30
+  },
+  {
+    "url": "https://crown.sugamhomes.com/vr_exterior/",
+    "local": null,
+    "category": "External",
+    "section": "Virtual tour",
+    "status": "Embed / link"
+  },
+  {
+    "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3684.25437776092!2d88.4510268!3d22.569587400000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a02755d63f6c93b%3A0x24f5a4877ba20e5b!2sCrown%20at%20Aquaview!5e0!3m2!1sen!2sin!4v1746151991097!5m2!1sen!2sin",
+    "local": null,
+    "category": "External",
+    "section": "Crown at Aquaview location map",
+    "status": "Embed / link"
+  },
+  {
+    "url": "https://www.youtube-nocookie.com/embed/5js-bTrNZDk?si=dmO_eLEGfchCii6L",
+    "local": null,
+    "category": "External",
+    "section": "Crown at Aquaview connectivity video",
+    "status": "Embed / link",
+    "title": "CROWN Mahisbathan – Where Wetlands Meet Work, Life & Wonder"
+  },
+  {
+    "url": "https://www.youtube-nocookie.com/embed/9XabiRSvRr0?si=RO_fjFffbW5TZRmY",
+    "local": null,
+    "category": "External",
+    "section": "Crown at Aquaview customer testimonial video",
+    "status": "Embed / link",
+    "title": "📍 \"It’s the Location That Sealed the Deal” – Real Talk from a Future Crown Resident"
+  },
+  {
+    "url": "https://www.youtube-nocookie.com/embed/rlrXq6M9eEs?si=ZsPcD56h1taYAikO",
+    "local": null,
+    "category": "External",
+    "section": "Crown at Aquaview customer testimonial video",
+    "status": "Embed / link",
+    "title": "More Than a Home. It's a Horizon of Possibilities."
+  },
+  {
+    "url": "https://www.youtube-nocookie.com/embed/SFItXwvpmkg?si=Qpv23qAjF_PoEsTB",
+    "local": null,
+    "category": "External",
+    "section": "Crown at Aquaview sky club video",
+    "status": "Embed / link",
+    "title": "Crown at Aquaview – Discover the Sky Club Lifestyle | CROWN Teaser"
+  },
+  {
+    "url": "https://www.youtube-nocookie.com/embed/VtPhuH4cZbU?autoplay=1&loop=1&playlist=VtPhuH4cZbU&controls=0&mute=1&modestbranding=1&rel=0&iv_load_policy=3",
+    "local": null,
+    "category": "External",
+    "section": "Hero film",
+    "status": "Embed / link",
+    "title": "Crown at Aquaview | Luxury Apartments in Sector V Kolkata | Teaser"
+  },
+  {
+    "url": "https://www.youtube-nocookie.com/embed/vwIefPNXdzk?si=xKsKcYTyrw8OfhpD",
+    "local": null,
+    "category": "External",
+    "section": "Crown at Aquaview customer testimonial video",
+    "status": "Embed / link",
+    "title": "Why This Crown Home Just Felt Right – A Resident's Honest Experience"
+  },
+  {
+    "url": "https://www.youtube-nocookie.com/embed/yyZe_G0SMJY?si=bnIBwbR7_y-aBFer",
+    "local": null,
+    "category": "External",
+    "section": "Crown at Aquaview overview video",
+    "status": "Embed / link",
+    "title": "Crown at Aqua view |Full Project Walkthrough |Luxury 3/4/5 BHK Flats in Newtown Kolkata"
+  },
+  {
+    "url": "https://i.ytimg.com/vi/5js-bTrNZDk/hqdefault.jpg",
+    "local": "archive/posters/5js-bTrNZDk.jpg",
+    "width": 480,
+    "height": 360,
+    "category": "Film thumbnail",
+    "section": "Film archive",
+    "status": "OK"
+  },
+  {
+    "url": "https://i.ytimg.com/vi/9XabiRSvRr0/hqdefault.jpg",
+    "local": "archive/posters/9XabiRSvRr0.jpg",
+    "width": 480,
+    "height": 360,
+    "category": "Film thumbnail",
+    "section": "Film archive",
+    "status": "OK"
+  },
+  {
+    "url": "https://i.ytimg.com/vi/rlrXq6M9eEs/hqdefault.jpg",
+    "local": "archive/posters/rlrXq6M9eEs.jpg",
+    "width": 480,
+    "height": 360,
+    "category": "Film thumbnail",
+    "section": "Film archive",
+    "status": "OK"
+  },
+  {
+    "url": "https://i.ytimg.com/vi/SFItXwvpmkg/hqdefault.jpg",
+    "local": "archive/posters/SFItXwvpmkg.jpg",
+    "width": 480,
+    "height": 360,
+    "category": "Film thumbnail",
+    "section": "Film archive",
+    "status": "OK"
+  },
+  {
+    "url": "https://i.ytimg.com/vi/VtPhuH4cZbU/hqdefault.jpg",
+    "local": "archive/posters/VtPhuH4cZbU.jpg",
+    "width": 480,
+    "height": 360,
+    "category": "Film thumbnail",
+    "section": "Film archive",
+    "status": "OK"
+  },
+  {
+    "url": "https://i.ytimg.com/vi/vwIefPNXdzk/hqdefault.jpg",
+    "local": "archive/posters/vwIefPNXdzk.jpg",
+    "width": 480,
+    "height": 360,
+    "category": "Film thumbnail",
+    "section": "Film archive",
+    "status": "OK"
+  },
+  {
+    "url": "https://i.ytimg.com/vi/yyZe_G0SMJY/hqdefault.jpg",
+    "local": "archive/posters/yyZe_G0SMJY.jpg",
+    "width": 480,
+    "height": 360,
+    "category": "Film thumbnail",
+    "section": "Film archive",
+    "status": "OK"
+  },
+  {
+    "local": "archive/Crown-Brochure/11-37.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=11",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/12-41.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=12",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/13-50.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=13",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/14-54.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=14",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/16-62.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=16",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/17-66.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=17",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/19-74.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=19",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/22-85.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=22",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/23-91.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=23",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/24-95.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=24",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/25-101.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=25",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/26-105.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=26",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/28-113.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=28",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/29-121.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=29",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/31-129.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=31",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/32-136.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=32",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/33-143.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=33",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/35-149.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=35",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/36-153.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=36",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/37-157.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=37",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/39-167.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=39",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/4-8.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=4",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/40-171.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=40",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/41-175.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=41",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/42-179.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=42",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/43-183.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=43",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/44-187.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=44",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/45-191.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=45",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/46-195.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=46",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/47-199.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=47",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/49-205.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=49",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/50-209.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=50",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/51-213.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=51",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/51-215.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=51",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/52-219.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=52",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/52-221.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=52",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/53-225.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=53",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/53-227.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=53",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/54-231.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=54",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/54-233.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=54",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/56-241.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=56",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/57-245.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=57",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/58-249.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=58",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/6-21.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=6",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/61-264.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=61",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/62-268.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=62",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/63-273.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=63",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/7-25.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=7",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown-Brochure/9-31.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown-Brochure.pdf#page=9",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/11-574.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=11",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/12-577.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=12",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/12-578.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=12",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/13-584.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=13",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/14-591.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=14",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/16-529.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=16",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/17-537.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=17",
+    "category": "Embedded artwork",
+    "section": "Overview",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/panorama-640.webp",
+      "public/media/panorama-1280.webp",
+      "public/media/panorama-1878.webp",
+      "public/share.jpg"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/18-544.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=18",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/19-552.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=19",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/20-560.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=20",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/22-482.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=22",
+    "category": "Embedded artwork",
+    "section": "Architecture",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/arrival-640.webp",
+      "public/media/arrival-1280.webp",
+      "public/media/arrival-1299.webp"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/23-489.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=23",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/23-490.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=23",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/24-498.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=24",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/25-506.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=25",
+    "category": "Embedded artwork",
+    "section": "Hero",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/hero-640.webp",
+      "public/media/hero-1280.webp",
+      "public/media/hero-1828.webp"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/26-426.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=26",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/28-435.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=28",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/29-443.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=29",
+    "category": "Embedded artwork",
+    "section": "Gallery & amenities",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/garden-640.webp",
+      "public/media/garden-1280.webp",
+      "public/media/garden-1829.webp"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/31-388.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=31",
+    "category": "Embedded artwork",
+    "section": "Wetlands",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/wetlands-640.webp",
+      "public/media/wetlands-1280.webp",
+      "public/media/wetlands-1829.webp"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/32-393.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=32",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/33-402.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=33",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/35-411.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=35",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/36-347.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=36",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/37-353.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=37",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/38-361.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=38",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/39-367.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=39",
+    "category": "Embedded artwork",
+    "section": "Gallery & amenities",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/basketball-640.webp",
+      "public/media/basketball-1280.webp",
+      "public/media/basketball-1828.webp"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/4-668.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=4",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/40-373.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=40",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/41-304.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=41",
+    "category": "Embedded artwork",
+    "section": "Gallery & amenities",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/fitness-640.webp",
+      "public/media/fitness-1280.webp",
+      "public/media/fitness-1828.webp"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/42-310.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=42",
+    "category": "Embedded artwork",
+    "section": "Gallery & amenities",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/play-640.webp",
+      "public/media/play-1280.webp",
+      "public/media/play-1829.webp"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/43-318.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=43",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/44-325.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=44",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/45-331.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=45",
+    "category": "Embedded artwork",
+    "section": "Gallery & amenities",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/seniors-640.webp",
+      "public/media/seniors-1280.webp",
+      "public/media/seniors-1828.webp"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/46-265.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=46",
+    "category": "Embedded artwork",
+    "section": "Gallery & amenities",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/lawn-640.webp",
+      "public/media/lawn-1280.webp",
+      "public/media/lawn-1829.webp"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/47-271.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=47",
+    "category": "Embedded artwork",
+    "section": "Gallery & amenities",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/walk-640.webp",
+      "public/media/walk-1280.webp",
+      "public/media/walk-1828.webp"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/49-282.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=49",
+    "category": "Embedded artwork",
+    "section": "Gallery & amenities",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/skywalk-640.webp",
+      "public/media/skywalk-1280.webp",
+      "public/media/skywalk-1829.webp"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/50-290.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=50",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/51-216.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=51",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/51-217.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=51",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/52-225.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=52",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/52-226.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=52",
+    "category": "Embedded artwork",
+    "section": "Gallery & amenities",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/terrace-640.webp",
+      "public/media/terrace-916.webp"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/53-233.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=53",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/53-234.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=53",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/54-241.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=54",
+    "category": "Embedded artwork",
+    "section": "Gallery & amenities",
+    "status": "Extracted",
+    "optimized": [
+      "public/media/lounge-640.webp",
+      "public/media/lounge-916.webp"
+    ]
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/54-242.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=54",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/54-243.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=54",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/56-174.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=56",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/57-181.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=57",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/58-188.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=58",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/59-198.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=59",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/6-618.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=6",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/61-82.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=61",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/62-90.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=62",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/63-99.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=63",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/7-624.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=7",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "local": "archive/Crown_Brochure_AW_120525_/9-632.jpeg",
+    "url": "https://crown.sugamhomes.com/img/Crown_Brochure_AW_120525_.pdf#page=9",
+    "category": "Embedded artwork",
+    "section": "Brochure archive",
+    "status": "Extracted"
+  },
+  {
+    "url": "https://www.instagram.com/reel/DKwPbTzRzFX/",
+    "category": "External",
+    "local": null,
+    "section": "Collaborations",
+    "status": "Link"
+  },
+  {
+    "url": "https://www.instagram.com/reel/DLM3N8RPPHW/",
+    "category": "External",
+    "local": null,
+    "section": "Collaborations",
+    "status": "Link"
+  },
+  {
+    "url": "https://www.instagram.com/reel/DKZGkpPy5MT/",
+    "category": "External",
+    "local": null,
+    "section": "Collaborations",
+    "status": "Link"
+  },
+  {
+    "local": "public/media/plan-3-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=3",
+    "category": "Plan",
+    "section": "Location",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-3-640.webp",
+      "public/media/plan-3-1280.webp",
+      "public/media/plan-3-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-4-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=4",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-4-640.webp",
+      "public/media/plan-4-1280.webp",
+      "public/media/plan-4-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-5-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=5",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-5-640.webp",
+      "public/media/plan-5-1280.webp",
+      "public/media/plan-5-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-6-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=6",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-6-640.webp",
+      "public/media/plan-6-1280.webp",
+      "public/media/plan-6-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-7-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=7",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-7-640.webp",
+      "public/media/plan-7-1280.webp",
+      "public/media/plan-7-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-8-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=8",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-8-640.webp",
+      "public/media/plan-8-1280.webp",
+      "public/media/plan-8-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-9-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=9",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-9-640.webp",
+      "public/media/plan-9-1280.webp",
+      "public/media/plan-9-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-10-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=10",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-10-640.webp",
+      "public/media/plan-10-1280.webp",
+      "public/media/plan-10-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-11-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=11",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-11-640.webp",
+      "public/media/plan-11-1280.webp",
+      "public/media/plan-11-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-12-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=12",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-12-640.webp",
+      "public/media/plan-12-1280.webp",
+      "public/media/plan-12-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-13-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=13",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-13-640.webp",
+      "public/media/plan-13-1280.webp",
+      "public/media/plan-13-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-14-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=14",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-14-640.webp",
+      "public/media/plan-14-1280.webp",
+      "public/media/plan-14-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-15-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=15",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-15-640.webp",
+      "public/media/plan-15-1280.webp",
+      "public/media/plan-15-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-16-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=16",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-16-640.webp",
+      "public/media/plan-16-1280.webp",
+      "public/media/plan-16-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-17-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=17",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-17-640.webp",
+      "public/media/plan-17-1280.webp",
+      "public/media/plan-17-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-18-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=18",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-18-640.webp",
+      "public/media/plan-18-1280.webp",
+      "public/media/plan-18-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-19-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=19",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-19-640.webp",
+      "public/media/plan-19-1280.webp",
+      "public/media/plan-19-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-20-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=20",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-20-640.webp",
+      "public/media/plan-20-1280.webp",
+      "public/media/plan-20-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-21-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=21",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-21-640.webp",
+      "public/media/plan-21-1280.webp",
+      "public/media/plan-21-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-22-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=22",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-22-640.webp",
+      "public/media/plan-22-1280.webp",
+      "public/media/plan-22-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-23-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=23",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-23-640.webp",
+      "public/media/plan-23-1280.webp",
+      "public/media/plan-23-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-24-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=24",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-24-640.webp",
+      "public/media/plan-24-1280.webp",
+      "public/media/plan-24-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-25-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=25",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-25-640.webp",
+      "public/media/plan-25-1280.webp",
+      "public/media/plan-25-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-26-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=26",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-26-640.webp",
+      "public/media/plan-26-1280.webp",
+      "public/media/plan-26-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-27-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=27",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-27-640.webp",
+      "public/media/plan-27-1280.webp",
+      "public/media/plan-27-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-28-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=28",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-28-640.webp",
+      "public/media/plan-28-1280.webp",
+      "public/media/plan-28-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-29-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=29",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-29-640.webp",
+      "public/media/plan-29-1280.webp",
+      "public/media/plan-29-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-30-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=30",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-30-640.webp",
+      "public/media/plan-30-1280.webp",
+      "public/media/plan-30-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-31-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=31",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-31-640.webp",
+      "public/media/plan-31-1280.webp",
+      "public/media/plan-31-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-32-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=32",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-32-640.webp",
+      "public/media/plan-32-1280.webp",
+      "public/media/plan-32-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-33-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=33",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-33-640.webp",
+      "public/media/plan-33-1280.webp",
+      "public/media/plan-33-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-34-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=34",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-34-640.webp",
+      "public/media/plan-34-1280.webp",
+      "public/media/plan-34-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-35-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=35",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-35-640.webp",
+      "public/media/plan-35-1280.webp",
+      "public/media/plan-35-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-36-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=36",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-36-640.webp",
+      "public/media/plan-36-1280.webp",
+      "public/media/plan-36-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-37-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=37",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-37-640.webp",
+      "public/media/plan-37-1280.webp",
+      "public/media/plan-37-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-38-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=38",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-38-640.webp",
+      "public/media/plan-38-1280.webp",
+      "public/media/plan-38-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-39-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=39",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-39-640.webp",
+      "public/media/plan-39-1280.webp",
+      "public/media/plan-39-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-40-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=40",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-40-640.webp",
+      "public/media/plan-40-1280.webp",
+      "public/media/plan-40-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-41-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=41",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-41-640.webp",
+      "public/media/plan-41-1280.webp",
+      "public/media/plan-41-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-42-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=42",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-42-640.webp",
+      "public/media/plan-42-1280.webp",
+      "public/media/plan-42-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-43-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=43",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-43-640.webp",
+      "public/media/plan-43-1280.webp",
+      "public/media/plan-43-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-44-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=44",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-44-640.webp",
+      "public/media/plan-44-1280.webp",
+      "public/media/plan-44-2620.webp"
+    ]
+  },
+  {
+    "local": "public/media/plan-45-2620.webp",
+    "url": "https://crown.sugamhomes.com/img/Floor%20Plan%20Crown%20Booklet%207.0-compressed.pdf#page=45",
+    "category": "Plan",
+    "section": "Floor plans",
+    "status": "Rendered",
+    "optimized": [
+      "public/media/plan-45-640.webp",
+      "public/media/plan-45-1280.webp",
+      "public/media/plan-45-2620.webp"
+    ]
+  }
+]

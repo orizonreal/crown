@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+research/
+crown.html
+assets.json
+*.log
+
+
+Crown-at-Aquaview.zip

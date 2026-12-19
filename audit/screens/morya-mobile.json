@@ -1,0 +1,205 @@
+{
+  "url": "https://morya.sugamhomes.com/",
+  "width": 390,
+  "height": 844,
+  "frames": [
+    {
+      "time": 7649,
+      "animations": [
+        [
+          "opacity",
+          "counter-section aos-init",
+          1000
+        ],
+        [
+          "transform",
+          "counter-section aos-init",
+          1000
+        ],
+        [
+          "opacity",
+          "section-title text-center aos-init",
+          900
+        ],
+        [
+          "transform",
+          "section-title text-center aos-init",
+          900
+        ],
+        [
+          "opacity",
+          "section-subtitle text-center aos-init",
+          900
+        ],
+        [
+          "transform",
+          "section-subtitle text-center aos-init",
+          900
+        ],
+        [
+          "opacity",
+          "section-title aos-init",
+          900
+        ],
+        [
+          "transform",
+          "section-title aos-init",
+          900
+        ],
+        [
+          "opacity",
+          "location-subtitle aos-init",
+          900
+        ],
+        [
+          "transform",
+          "location-subtitle aos-init",
+          900
+        ],
+        [
+          "opacity",
+          "location-card aos-init",
+          1000
+        ],
+        [
+          "transform",
+          "location-card aos-init",
+          1000
+        ],
+        [
+          "opacity",
+          "col-lg-8 aos-init",
+          1200
+        ],
+        [
+          "transform",
+          "col-lg-8 aos-init",
+          1200
+        ],
+        [
+          "opacity",
+          "section-title text-center mb-5 aos-init",
+          900
+        ],
+        [
+          "transform",
+          "section-title text-center mb-5 aos-init",
+          900
+        ],
+        [
+          "opacity",
+          "spec-card aos-init",
+          800
+        ],
+        [
+          "transform",
+          "spec-card aos-init",
+          800
+        ],
+        [
+          "opacity",
+          "spec-card aos-init",
+          800
+        ],
+        [
+          "transform",
+          "spec-card aos-init",
+          800
+        ],
+        [
+          "opacity",
+          "spec-card aos-init",
+          800
+        ],
+        [
+          "transform",
+          "spec-card aos-init",
+          800
+        ],
+        [
+          "opacity",
+          "spec-card aos-init",
+          800
+        ],
+        [
+          "transform",
+          "spec-card aos-init",
+          800
+        ],
+        [
+          "opacity",
+          "spec-card aos-init",
+          800
+        ],
+        [
+          "transform",
+          "spec-card aos-init",
+          800
+        ],
+        [
+          "opacity",
+          "spec-card aos-init",
+          800
+        ],
+        [
+          "transform",
+          "spec-card aos-init",
+          800
+        ],
+        [
+          "opacity",
+          "section-title text-white aos-init",
+          900
+        ],
+        [
+          "transform",
+          "section-title text-white aos-init",
+          900
+        ]
+      ]
+    },
+    {
+      "time": 8369,
+      "animations": [
+        [
+          "rotateText",
+          "[object SVGAnimatedString]",
+          12000
+        ]
+      ]
+    },
+    {
+      "time": 9437,
+      "animations": [
+        [
+          "rotateText",
+          "[object SVGAnimatedString]",
+          12000
+        ]
+      ]
+    },
+    {
+      "time": 13227,
+      "animations": [
+        [
+          "transform",
+          "swiper-wrapper",
+          15000
+        ],
+        [
+          "rotateText",
+          "[object SVGAnimatedString]",
+          12000
+        ]
+      ]
+    }
+  ],
+  "final": {
+    "height": 11485,
+    "width": 390,
+    "images": 134,
+    "missing": [
+      "https://www.facebook.com/tr"
+    ]
+  }
+}

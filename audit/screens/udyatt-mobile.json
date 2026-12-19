@@ -1,0 +1,133 @@
+{
+  "url": "https://udyatt.com/",
+  "width": 390,
+  "height": 844,
+  "frames": [
+    {
+      "time": 6825,
+      "animations": [
+        [
+          "width",
+          "swiper-slide swiper-slide-active",
+          500
+        ],
+        [
+          "margin-right",
+          "swiper-slide swiper-slide-active",
+          500
+        ],
+        [
+          "width",
+          "swiper-slide swiper-slide-next",
+          500
+        ],
+        [
+          "margin-right",
+          "swiper-slide swiper-slide-next",
+          500
+        ],
+        [
+          "width",
+          "swiper-slide",
+          500
+        ],
+        [
+          "margin-right",
+          "swiper-slide",
+          500
+        ],
+        [
+          "width",
+          "swiper-slide",
+          500
+        ],
+        [
+          "margin-right",
+          "swiper-slide",
+          500
+        ],
+        [
+          "width",
+          "swiper-slide",
+          500
+        ],
+        [
+          "margin-right",
+          "swiper-slide",
+          500
+        ],
+        [
+          "blingPulse",
+          "play-btn",
+          1500
+        ],
+        [
+          "pulse",
+          "chat-float-btn",
+          2500
+        ]
+      ]
+    },
+    {
+      "time": 7536,
+      "animations": [
+        [
+          "blingPulse",
+          "play-btn",
+          1500
+        ],
+        [
+          "pulse",
+          "chat-float-btn",
+          2500
+        ]
+      ]
+    },
+    {
+      "time": 8545,
+      "animations": [
+        [
+          "blingPulse",
+          "play-btn",
+          1500
+        ],
+        [
+          "pulse",
+          "chat-float-btn",
+          2500
+        ]
+      ]
+    },
+    {
+      "time": 12358,
+      "animations": [
+        [
+          "transform",
+          "owl-stage",
+          600
+        ],
+        [
+          "transform",
+          "owl-stage",
+          600
+        ],
+        [
+          "blingPulse",
+          "play-btn",
+          1500
+        ],
+        [
+          "pulse",
+          "chat-float-btn",
+          2500
+        ]
+      ]
+    }
+  ],
+  "final": {
+    "height": 7690,
+    "width": 390,
+    "images": 234,
+    "missing": []
+  }
+}

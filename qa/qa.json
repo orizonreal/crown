@@ -1,0 +1,103 @@
+{
+  "widths": [
+    {
+      "width": 320,
+      "height": 640,
+      "contentWidth": 320,
+      "hero": 640,
+      "badLinks": [],
+      "overlap": false
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "contentWidth": 360,
+      "hero": 800,
+      "badLinks": [],
+      "overlap": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "contentWidth": 390,
+      "hero": 844,
+      "badLinks": [],
+      "overlap": false
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "contentWidth": 430,
+      "hero": 932,
+      "badLinks": [],
+      "overlap": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "contentWidth": 768,
+      "hero": 1024,
+      "badLinks": [],
+      "overlap": false
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "contentWidth": 1024,
+      "hero": 768,
+      "badLinks": [],
+      "overlap": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "contentWidth": 1920,
+      "hero": 1080,
+      "badLinks": [],
+      "overlap": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "contentWidth": 1440,
+      "hero": 900,
+      "badLinks": [],
+      "overlap": false
+    }
+  ],
+  "errors": [],
+  "checks": [
+    "Eight responsive widths and fragment links",
+    "Metadata, structured starting price, SEO files and deferred embeds",
+    "Required fields, consent, CRM test delivery, UTM attribution, duplicate rejection and phone validation",
+    "Brochure, prices, home-specific enquiry and plan links",
+    "All towers, 41 floor and unit sheets, zoom and drawing links",
+    "Amenities, gallery filters, keyboard controls, construction archive and FAQ",
+    "Mobile menu, touch swipe and two-finger zoom",
+    "Film and interactive map activation with external responses mocked",
+    "All inventory file paths exist",
+    "All seven film controls and full location sheet"
+  ],
+  "accessibility": [
+    {
+      "where": "390",
+      "issues": []
+    },
+    {
+      "where": "1440",
+      "issues": []
+    },
+    {
+      "where": "enquiry",
+      "issues": []
+    },
+    {
+      "where": "viewer",
+      "issues": []
+    },
+    {
+      "where": "navigation",
+      "issues": []
+    }
+  ]
+}

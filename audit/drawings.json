@@ -1,0 +1,330 @@
+[
+  {
+    "page": 5,
+    "tower": "T1",
+    "selector": "5th floor",
+    "type": "Floor layouts",
+    "path": "/media/plan-5-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 6,
+    "tower": "T1",
+    "selector": "6th, 9th … 27th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-6-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 7,
+    "tower": "T1",
+    "selector": "7th, 10th … 28th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-7-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 8,
+    "tower": "T1",
+    "selector": "8th, 11th … 26th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-8-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 9,
+    "tower": "T1",
+    "selector": "Unit A",
+    "type": "3 BHK · 2 toilets",
+    "path": "/media/plan-9-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 10,
+    "tower": "T1",
+    "selector": "Unit B",
+    "type": "3 BHK · 2 toilets",
+    "path": "/media/plan-10-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 11,
+    "tower": "T1",
+    "selector": "Unit C",
+    "type": "3 BHK · 2 toilets",
+    "path": "/media/plan-11-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 12,
+    "tower": "T1",
+    "selector": "Unit D",
+    "type": "3 BHK · 2 toilets",
+    "path": "/media/plan-12-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 13,
+    "tower": "T2",
+    "selector": "5th floor",
+    "type": "Floor layouts",
+    "path": "/media/plan-13-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 14,
+    "tower": "T2",
+    "selector": "6th, 9th … 27th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-14-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 15,
+    "tower": "T2",
+    "selector": "7th, 10th … 28th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-15-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 16,
+    "tower": "T2",
+    "selector": "8th, 11th … 26th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-16-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 17,
+    "tower": "T2",
+    "selector": "Unit A",
+    "type": "3 BHK · 2 toilets",
+    "path": "/media/plan-17-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 18,
+    "tower": "T2",
+    "selector": "Unit B",
+    "type": "3 BHK · 3 toilets",
+    "path": "/media/plan-18-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 19,
+    "tower": "T2",
+    "selector": "Unit C",
+    "type": "3 BHK · 3 toilets",
+    "path": "/media/plan-19-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 20,
+    "tower": "T2",
+    "selector": "Unit D",
+    "type": "3 BHK · 2 toilets",
+    "path": "/media/plan-20-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 21,
+    "tower": "T3",
+    "selector": "5th floor",
+    "type": "Floor layouts",
+    "path": "/media/plan-21-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 22,
+    "tower": "T3",
+    "selector": "6th, 9th … 27th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-22-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 23,
+    "tower": "T3",
+    "selector": "7th, 10th … 28th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-23-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 24,
+    "tower": "T3",
+    "selector": "8th, 11th … 26th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-24-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 25,
+    "tower": "T3",
+    "selector": "Unit A",
+    "type": "3 BHK · 2 toilets",
+    "path": "/media/plan-25-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 26,
+    "tower": "T3",
+    "selector": "Unit B",
+    "type": "3 BHK · 2 toilets",
+    "path": "/media/plan-26-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 27,
+    "tower": "T3",
+    "selector": "Unit C",
+    "type": "3 BHK · 2 toilets",
+    "path": "/media/plan-27-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 28,
+    "tower": "T3",
+    "selector": "Unit D",
+    "type": "3 BHK · 2 toilets",
+    "path": "/media/plan-28-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 29,
+    "tower": "T4",
+    "selector": "1st floor",
+    "type": "Floor layouts",
+    "path": "/media/plan-29-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 30,
+    "tower": "T4",
+    "selector": "2nd, 5th … 26th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-30-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 31,
+    "tower": "T4",
+    "selector": "3rd, 6th … 27th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-31-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 32,
+    "tower": "T4",
+    "selector": "4th, 7th … 28th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-32-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 33,
+    "tower": "T4",
+    "selector": "Unit A",
+    "type": "4 BHK · 4 toilets",
+    "path": "/media/plan-33-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 34,
+    "tower": "T4",
+    "selector": "Unit B",
+    "type": "4 BHK · 3 toilets",
+    "path": "/media/plan-34-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 35,
+    "tower": "T4",
+    "selector": "Unit C",
+    "type": "4 BHK · 3 toilets",
+    "path": "/media/plan-35-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 36,
+    "tower": "T5",
+    "selector": "5th floor",
+    "type": "Floor layouts",
+    "path": "/media/plan-36-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 37,
+    "tower": "T5",
+    "selector": "6th, 9th … 30th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-37-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 38,
+    "tower": "T5",
+    "selector": "7th, 10th … 28th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-38-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 39,
+    "tower": "T5",
+    "selector": "8th, 11th … 29th floors",
+    "type": "Floor layouts",
+    "path": "/media/plan-39-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 40,
+    "tower": "T5",
+    "selector": "Unit A",
+    "type": "3 BHK · 3 toilets",
+    "path": "/media/plan-40-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 41,
+    "tower": "T5",
+    "selector": "Unit B",
+    "type": "4 BHK · 3 toilets",
+    "path": "/media/plan-41-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 42,
+    "tower": "T5",
+    "selector": "Unit C",
+    "type": "5 BHK · 4 toilets",
+    "path": "/media/plan-42-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 43,
+    "tower": "T5",
+    "selector": "Unit D",
+    "type": "4 BHK · 3 toilets",
+    "path": "/media/plan-43-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 44,
+    "tower": "T5",
+    "selector": "Unit E",
+    "type": "3 BHK · 3 toilets",
+    "path": "/media/plan-44-2620.webp",
+    "verified": true
+  },
+  {
+    "page": 45,
+    "tower": "T5",
+    "selector": "Unit F",
+    "type": "3 BHK · 3 toilets",
+    "path": "/media/plan-45-2620.webp",
+    "verified": true
+  }
+]

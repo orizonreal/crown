@@ -1,0 +1,70 @@
+{
+  "url": "https://morya.sugamhomes.com/",
+  "width": 1440,
+  "height": 900,
+  "frames": [
+    {
+      "time": 14866,
+      "animations": [
+        [
+          "rotateText",
+          "[object SVGAnimatedString]",
+          12000
+        ]
+      ]
+    },
+    {
+      "time": 19387,
+      "animations": [
+        [
+          "rotateText",
+          "[object SVGAnimatedString]",
+          12000
+        ]
+      ]
+    },
+    {
+      "time": 22127,
+      "animations": [
+        [
+          "transform",
+          "swiper-wrapper",
+          15000
+        ],
+        [
+          "opacity",
+          "construction-prev construction-btn swiper-button-prev aos-init swiper-button-dis",
+          1000
+        ],
+        [
+          "rotateText",
+          "[object SVGAnimatedString]",
+          12000
+        ]
+      ]
+    },
+    {
+      "time": 26077,
+      "animations": [
+        [
+          "transform",
+          "swiper-wrapper",
+          15000
+        ],
+        [
+          "rotateText",
+          "[object SVGAnimatedString]",
+          12000
+        ]
+      ]
+    }
+  ],
+  "final": {
+    "height": 10716,
+    "width": 1440,
+    "images": 134,
+    "missing": [
+      "https://www.facebook.com/tr"
+    ]
+  }
+}
