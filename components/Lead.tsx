@@ -68,7 +68,7 @@ export function EnquiryProvider({
         sessionStorage.setItem(autoPopupKey, "1");
       } catch {}
       setRequest((current) => current ?? { intent: 0, auto: true });
-    }, 8000);
+    }, 7000);
     return () => clearTimeout(timer);
   }, [enabled]);
   const open: Open = (intent = 0, home, plan) =>
