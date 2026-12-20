@@ -1,16 +1,18 @@
 import { name, homes, location, faq } from "@/data/project";
-import { leadConfig, partner } from "@/data/partner";
+import { publicationOrigin } from "@/data/publication";
+import { leadConfig } from "@/data/lead-config";
 import Site from "@/components/Site";
 export const dynamic = "force-dynamic";
 export default function Page() {
+  const domain = publicationOrigin();
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "ApartmentComplex",
         name,
-        url: partner.domain,
-        image: partner.domain ? partner.domain + "/share.jpg" : undefined,
+        url: domain,
+        image: domain ? domain + "/share.jpg" : undefined,
         address: {
           "@type": "PostalAddress",
           streetAddress: "Mahisbathan, off Sector V",
@@ -62,7 +64,7 @@ export default function Page() {
           __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
         }}
       />
-      <Site enabled={!!leadConfig().endpoint} />
+      <Site enabled={!!leadConfig()} />
     </>
   );
 }

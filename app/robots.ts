@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
-import { partner } from "@/data/partner";
+import { publicationOrigin } from "@/data/publication";
 export default function robots(): MetadataRoute.Robots {
-  return partner.domain
+  const domain = publicationOrigin();
+  return domain
     ? {
         rules: { userAgent: "*", allow: "/", disallow: "/api/" },
-        sitemap: partner.domain + "/sitemap.xml",
+        sitemap: domain + "/sitemap.xml",
       }
     : { rules: { userAgent: "*", disallow: "/" } };
 }

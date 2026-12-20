@@ -2,6 +2,14 @@
 
 The local production build passed on Windows with Node 24.12, Next.js 16.5.3 and Chrome. No public deployment was made. Lead delivery was exercised with an isolated local receiver. A separate run with the delivered blank partner configuration confirmed the site returns 200, disallows indexing and returns 503 on an unconfigured lead POST.
 
+[Restored hero and measurements](audit/RESTORATION.md) · [Earlier visual report](audit/REPORT.md) · [Desktop and mobile comparison](audit/index.html) · [Interaction results](audit/journey.json)
+
+## Contact and footer update
+
+[Desktop footer](audit/contact/footer-1440.png) · [Tablet footer](audit/contact/footer-768.png) · [Mobile footer](audit/contact/footer-390.png) · [Full desktop page](audit/screens/contact-update-desktop.jpg) · [Full mobile page](audit/screens/contact-update-mobile.jpg)
+
+The current contact configuration is in [data/partner.ts](data/partner.ts). [Contact checks](audit/contact/verification.json) covered 31 phone and WhatsApp link pairs and 14 widths from 320 to 1920 px. Chrome opened the credit in a separate tab. The buttons were checked by inspecting their destinations and decoded messages. No calls or messages were sent. The architecture section leads directly into construction updates. Earlier restoration reports show the previous footer and development partners section.
+
 ## Verification results
 
 | Check | Result |
@@ -37,7 +45,7 @@ Screenshots are reduced-size review copies. The QA server supplies a local test 
 
 ## Scope and launch checks
 
-- Chrome viewports and synthetic touch input were used. Physical iOS and Android, Safari, Firefox, screen-reader testing, third-party player playback and real-world Core Web Vitals were not measured. The automated checks are not accessibility certification.
-- Supply the operator’s name, registration where applicable, phone, WhatsApp, email, destination webhook and domain. Confirm optional marketing tag settings and privacy disclosures. Perform a real authorised delivery and cross-device check before advertising. The partner must confirm the external tour and film content, which can reference broader project offerings.
+- Chrome viewports and synthetic touch input were used. Physical iOS and Android, Safari, Firefox, screen-reader testing and real-world Core Web Vitals were not measured. All seven external films played muted in a separate Chrome check. Simulated Lighthouse results and interaction timings describe local lab runs. The automated checks are not accessibility certification.
+- Supply the operator’s name, registration where applicable, email if available, destination webhook and domain. Confirm optional marketing tag settings and privacy disclosures. Perform a real authorised delivery and cross-device check before advertising. The partner must confirm the external tour and film content, which can reference broader project offerings.
 - The [source and exception register](SOURCES.md) documents conflicting area figures, tower heights, marketing claims, image usage, project status and missing materials. Recheck live prices, regulatory status, agent authority and unit availability before publishing. See [setup and deployment](README.md).
 

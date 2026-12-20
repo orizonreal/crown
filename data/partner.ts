@@ -1,8 +1,15 @@
+// The telephone and WhatsApp links share this public contact number.
+const phoneLabel = "+91 84449 11007";
+const phone = phoneLabel.replaceAll(" ", "");
+
 export const partner = {
   name: process.env.NEXT_PUBLIC_PARTNER_NAME?.trim(),
   registration: process.env.NEXT_PUBLIC_PARTNER_RERA,
-  phone: process.env.NEXT_PUBLIC_PHONE,
-  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP?.replace(/\D/g, ""),
+  phoneLabel,
+  phone,
+  whatsapp: phone.slice(1),
+  message:
+    "Hi, I'm interested in Crown at Aquaview. Please share more details about pricing and availability.",
   email: process.env.NEXT_PUBLIC_EMAIL,
   domain: process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, ""),
   ga4: process.env.NEXT_PUBLIC_GA4_ID,
@@ -11,8 +18,3 @@ export const partner = {
   googleAds: process.env.NEXT_PUBLIC_ADS_ID,
   conversion: process.env.NEXT_PUBLIC_ADS_CONVERSION_LABEL,
 };
-// Only the route handler calls this. Never expose these values in a client prop.
-export const leadConfig = () => ({
-  endpoint: process.env.LEAD_ENDPOINT,
-  token: process.env.LEAD_TOKEN,
-});

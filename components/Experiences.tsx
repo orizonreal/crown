@@ -1,6 +1,5 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import {
-  amenities,
   gallery,
   films,
   tour,
@@ -10,59 +9,22 @@ import {
   map,
 } from "@/data/project";
 import { Label, Photo, Tabs, Icon, Arrows } from "./ui";
+import { Club } from "./Club";
+import { videos } from "@/data/editorial.json";
 import type { Show } from "./Viewer";
-export function Amenities() {
-  const [index, setIndex] = useState(0);
-  const categories = amenities.map((c) => c.title);
-  const group = amenities[index];
+export function Amenities({ show }: { show: Show }) {
   return (
     <>
-      <section id="amenities" className="pad dark amenities">
-        <div className="wrap">
-          <Label>Amenities</Label>
-          <h2>
-            The <em>Sky Club</em> &amp; grounds
-          </h2>
-          <Tabs
-            label="Amenity group"
-            active={group.title}
-            items={categories}
-            select={(t) => setIndex(categories.indexOf(t))}
-          />
-          <div className="clubGrid" aria-live="polite">
-            <Photo
-              key={group.photo}
-              id={group.photo}
-              alt={group.title + " at Crown"}
-              sizes="(max-width: 800px) 100vw, 55vw"
-            />
-            <div>
-              <div className="clubIndex" aria-hidden="true">
-                0{index + 1}
-                <span />
-                06
-              </div>
-              <h3>{group.title}</h3>
-              <p>{group.line}</p>
-              <ul>
-                {group.items.map((i) => (
-                  <li key={i}>{i}</li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
+      <Club show={show} />
       <section className="landscape pad wrap split">
         <div>
-          <Label>The landscape</Label>
           <h2>
             From garden trail <em>to treetops</em>
           </h2>
           <p>
             Walk among the trees or take the garden trail to the meditation
-            court. PLA Studio’s 50,000 sq. ft. landscape draws on the waterways
-            of the East Kolkata Wetlands.
+            court. The 50,000 sq. ft. landscape by international practice PLA
+            Studio draws on the waterways of the East Kolkata Wetlands.
           </p>
           <a href="#gallery" className="textLink">
             Explore the gallery <Icon type="down" />
@@ -85,30 +47,41 @@ export function Amenities() {
   );
 }
 export function Gallery({ show }: { show: Show }) {
+  const strip = useRef<HTMLDivElement>(null);
+  const scroll = (by: number) => {
+    const row = strip.current;
+    if (!row) return;
+    const far = row.scrollWidth - row.clientWidth;
+    if (by > 0 && row.scrollLeft >= far - 2) row.scrollTo({ left: 0 });
+    else if (by < 0 && row.scrollLeft < 2) row.scrollTo({ left: far });
+    else row.scrollBy({ left: by * row.clientWidth * 0.68 });
+  };
   const [cat, setCat] = useState("Architecture");
   const slides = Object.entries(gallery[cat as keyof typeof gallery]).map(
     ([id, title]) => ({ id, title }),
   );
   return (
     <section className="gallery pad wrap" id="gallery">
-      <Label>Project gallery</Label>
-      <h2>
-        Views <em>of Crown</em>
-      </h2>
-      <Tabs
-        items={Object.keys(gallery)}
-        label="Gallery category"
-        active={cat}
-        select={setCat}
-      />
+      <div className="galleryHead">
+        <h2>
+          The <em>gallery</em>
+        </h2>
+        <Tabs
+          items={Object.keys(gallery)}
+          label="Gallery category"
+          active={cat}
+          select={setCat}
+        />
+      </div>
       <div
+        ref={strip}
         className={"mosaic count" + slides.length}
         data-collection={cat}
         key={cat}
       >
         {slides.map(({ id, title }, index) => (
           <button key={id} onClick={() => show({ slides, index })}>
-            <Photo id={id} alt={title} sizes="(max-width: 800px) 90vw, 63vw" />
+            <Photo id={id} alt={title} sizes="(max-width: 800px) 90vw, 57vw" />
             <span>
               {title}
               <Icon type="expand" />
@@ -116,7 +89,20 @@ export function Gallery({ show }: { show: Show }) {
           </button>
         ))}
       </div>
-      <small>Artist’s impressions. Views vary by residence.</small>
+      <div className="galleryEnd">
+        <small>Artist’s impressions. Views vary by residence.</small>
+        <div className="arrows">
+          <button
+            aria-label="Previous gallery views"
+            onClick={() => scroll(-1)}
+          >
+            <Icon type="arrow" />
+          </button>
+          <button aria-label="Next gallery views" onClick={() => scroll(1)}>
+            <Icon type="arrow" />
+          </button>
+        </div>
+      </div>
     </section>
   );
 }
@@ -133,8 +119,9 @@ export function Cinema({ watch }: { watch: (i: number) => void }) {
           sizes="(max-width:800px) 120vw,100vw"
         />
         <div>
-          <Label>Films of Crown</Label>
-          <h2 aria-live="polite">{title}</h2>
+          <h2 aria-live="polite" key={title}>
+            {title}
+          </h2>
           <button
             className="play"
             aria-label={"Play " + title}
@@ -149,6 +136,7 @@ export function Cinema({ watch }: { watch: (i: number) => void }) {
           {films.map(([t, id], i) => (
             <button
               key={id}
+              title={videos[id as keyof typeof videos]}
               aria-pressed={film === i}
               onClick={() => setFilm(i)}
             >
@@ -173,6 +161,18 @@ export function Cinema({ watch }: { watch: (i: number) => void }) {
 export function Connectivity({ show }: { show: Show }) {
   const [interactive, setInteractive] = useState(false);
   const title = "Official location map and distance chart";
+  const featured = [
+    [
+      "Sector V Metro",
+      connections["Road & transport"]["Sector V Metro, Salt Lake"],
+    ],
+    ["Axis Mall", connections["Shopping & cinema"]["Axis Mall"]],
+    ["Tata Medical Centre", connections.Healthcare["Tata Medical Centre"]],
+    [
+      "Salt Lake Shikha Niketan",
+      connections["Schools & university"]["Salt Lake Shikha Niketan"],
+    ],
+  ];
   return (
     <section className="pad" id="location">
       <div className="wrap split">
@@ -181,12 +181,18 @@ export function Connectivity({ show }: { show: Show }) {
           <h2>
             Just off <em>Sector V</em>
           </h2>
-          <p>
-            Stay close to the offices of Salt Lake and the schools, shops and
-            hospitals of New Town.
-          </p>
-          {Object.entries(connections).map(([k, v], i) => (
-            <details key={k} name="distance" open={i === 0}>
+          <div className="distances">
+            {featured.map(([place, km]) => (
+              <div key={place}>
+                <strong>
+                  {km} <em>km</em>
+                </strong>
+                {place}
+              </div>
+            ))}
+          </div>
+          {Object.entries(connections).map(([k, v]) => (
+            <details key={k} name="distance">
               <summary>{k}</summary>
               <dl>
                 {Object.entries(v).map(([place, km]) => (
@@ -258,7 +264,6 @@ export function Progress({ show }: { show: Show }) {
   const current = slides[index];
   return (
     <section className="progress pad wrap" id="updates">
-      <Label>From the site</Label>
       <h2>
         Construction <em>updates</em>
       </h2>
@@ -284,8 +289,8 @@ export function Progress({ show }: { show: Show }) {
           </i>
         </button>
         <div>
-          <h3>{month}</h3>
-          <div className="thumbs">
+          <h3 key={month}>{month}</h3>
+          <div className="thumbs" key={month}>
             {slides.map(({ id, title }, i) => (
               <button
                 key={id}

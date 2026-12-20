@@ -1,0 +1,695 @@
+/* Shared interaction details */
+header.solid {
+  box-shadow: 0 1px 0 #99703e3b;
+}
+header.solid nav a {
+  white-space: nowrap;
+}
+header.solid nav a,
+.tabs button,
+.footGrid a,
+.textLink,
+.mobileMenu nav a,
+.close,
+summary {
+  transition:
+    color 0.3s,
+    background-color 0.32s,
+    border-color 0.32s,
+    box-shadow 0.32s;
+}
+header .headerBtn svg,
+.arrows button svg,
+.heroFoot button svg,
+.photoBar button svg,
+.cta i,
+.close svg {
+  transition: transform 0.37s cubic-bezier(0.25, 0.65, 0.25, 1);
+}
+@media (hover: hover) {
+  header .headerBtn:hover svg {
+    transform: translate(2px, -2px);
+  }
+  .arrows button:hover svg,
+  .photoBar button:hover svg,
+  .heroFoot button:first-child:hover svg {
+    transform: translateX(2px);
+  }
+  .heroFoot button:last-child:hover svg {
+    transform: translateY(3px);
+  }
+  .close:hover svg {
+    transform: rotate(90deg);
+  }
+  .mobileMenu nav a:hover {
+    color: var(--light);
+  }
+  .tabs button:not([aria-pressed="true"]):hover {
+    color: var(--gold);
+  }
+}
+.heroBase .cta {
+  border: 1px solid #f6dba2;
+}
+.heroBase .cta:hover i {
+  transform: translateX(2px);
+}
+.heroBase:before {
+  content: "";
+  position: absolute;
+  inset: -30px -12%;
+  z-index: -1;
+  background: radial-gradient(ellipse, #06202c75, transparent 71%);
+  pointer-events: none;
+}
+.heroFoot button:first-child i {
+  flex: none;
+}
+.heroFoot button:last-child svg {
+  flex: none;
+}
+@media (max-width: 440px) {
+  .heroFoot button {
+    max-width: 41%;
+    text-wrap: balance;
+    text-align: left;
+    letter-spacing: 0.065em;
+  }
+  .heroFoot button:last-child {
+    text-align: right;
+  }
+}
+/* Editorial hierarchy and the project's champagne rules */
+.overview h2 span,
+.overview h2 em {
+  display: block;
+}
+.overview .split h2 {
+  font-size: clamp(47px, 5vw, 88px);
+  line-height: 1.01;
+}
+.overview .stats {
+  border-block-color: #aa89534d;
+}
+.overview .stats strong {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.overview .stats > div {
+  display: grid;
+  align-content: center;
+  gap: 3px;
+}
+.wetlands.dark {
+  background: #193942;
+}
+.wetlands h2 {
+  line-height: 1;
+}
+.wetlands h2 em,
+.design h2 em,
+.visit h2 em {
+  color: #f2cf92;
+}
+.resData .amount strong {
+  font-variant-numeric: lining-nums;
+}
+.resData .amount {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6em;
+}
+.resData dd {
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+}
+.resData .actions .textLink {
+  font-size: 10.5px;
+}
+.residences .tabs button[aria-pressed="true"] .comparePrice {
+  color: var(--ink);
+}
+.amenities.dark {
+  background: linear-gradient(112deg, #0b2d38, #113e4b 60%, #0b313c);
+}
+.clubGrid .clubStage {
+  overflow: hidden;
+}
+.clubGrid .clubStage:focus-visible {
+  outline-offset: -5px;
+}
+.clubGrid figcaption h3 {
+  font-weight: 400;
+  line-height: 1.12;
+}
+.clubList summary {
+  font-weight: 500;
+  letter-spacing: 0.015em;
+}
+.clubList summary:hover {
+  color: var(--light);
+}
+.landscape .pair {
+  isolation: isolate;
+}
+.landscape .pair:before {
+  position: absolute;
+  content: "";
+  inset: 6% 3% 7% 7%;
+  border: 1px solid #b997604f;
+  z-index: -1;
+}
+.plans .wrap > .tabs {
+  gap: 0;
+  border-top: 1px solid var(--line);
+}
+.plans .wrap > .tabs button {
+  font: 500 clamp(20px, 1.7vw, 31px)/1.1 var(--serif);
+  padding-block: 13px;
+}
+.plans .wrap > .tabs button span {
+  font: 600 10px/1.5 var(--sans);
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+.plans .wrap > .tabs button[aria-pressed="true"] {
+  background: var(--pine);
+  color: var(--paper);
+}
+.plans .planGrid .drawing {
+  background-repeat: no-repeat;
+  background-position: center;
+  outline: 1px solid #b59a6b5e;
+  outline-offset: 5px;
+}
+.plans .planGrid .tabs {
+  gap: 0 24px;
+}
+.plans .planGrid .tabs button {
+  font-size: 14px;
+  font-weight: 550;
+}
+.planGrid select,
+.lead select {
+  cursor: pointer;
+}
+.planGrid select:focus,
+.lead :is(input, select):focus {
+  border-color: var(--gold);
+}
+.planGrid .cta {
+  margin-top: 19px;
+}
+.planGrid h3 {
+  font-weight: 400;
+}
+.gallery .mosaic {
+  gap: clamp(12px, 1.55vw, 25px);
+  align-items: center;
+  scrollbar-width: none;
+  padding-bottom: 0;
+}
+.gallery .mosaic::-webkit-scrollbar {
+  display: none;
+}
+.gallery .mosaic span {
+  font-family: var(--serif);
+  font-size: clamp(20px, 1.85vw, 31px);
+  letter-spacing: 0;
+  font-weight: 500;
+  background: linear-gradient(transparent, #05212ad9);
+}
+.gallery .galleryEnd {
+  margin-top: 15px;
+}
+.galleryEnd small {
+  margin: 0;
+  text-align: left;
+}
+.filmControls .filmStrip {
+  scrollbar-width: thin;
+  scrollbar-color: #b999629e transparent;
+}
+.filmStrip img {
+  transition: filter 0.4s;
+}
+.distances {
+  border-block: 1px solid var(--line);
+  padding-block: 19px;
+}
+.distances div:nth-child(even) {
+  padding-left: 18px;
+  border-left: 1px solid var(--line);
+}
+#location details:first-of-type {
+  border-top: 0;
+  margin-top: 0;
+}
+.design h2 {
+  line-height: 1.03;
+}
+.progress .thumbs button {
+  overflow: hidden;
+}
+.progressRow .thumbs img {
+  transition: transform 0.64s;
+}
+.progressRow .thumbs button:hover img {
+  transform: scale(1.045);
+}
+/* The arrival photograph carries the invitation, with a separate form on ivory. */
+.visit.dark {
+  background: #0b3036;
+}
+.visit .wrap.split {
+  align-items: stretch;
+  grid-template-columns: 1.04fr 1fr;
+  gap: 0;
+}
+.visit .visitView {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  padding: clamp(30px, 3.6vw, 72px);
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-self: stretch;
+  min-height: 100%;
+  background: var(--pine);
+}
+.visit .visitView:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(transparent 21%, #041f29a8 66%, #041e28ed);
+}
+.visit .visitView img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  object-position: 54% center;
+  z-index: -2;
+  margin: 0;
+}
+.visit .visitView h2 {
+  margin: 0 0 15px;
+  font-size: clamp(52px, 5vw, 84px);
+}
+.visit .visitView p {
+  font-size: 15px;
+  max-width: 36ch;
+}
+.visit .wrap.split > div:nth-child(2) {
+  padding: clamp(25px, 3vw, 52px) clamp(28px, 4vw, 72px);
+  border: none;
+  color: var(--ink);
+  background: var(--paper);
+  --line: #16363c42;
+  --gold: #815b26;
+}
+.visit .wrap .lead .cta {
+  background: var(--pine);
+  color: var(--paper);
+}
+.visit .wrap .lead .cta:hover:not(:disabled) {
+  color: var(--ink);
+  background: var(--light);
+}
+.visit .wrap .lead .notice,
+.leadDialog .notice {
+  color: #614623;
+  text-align: center;
+}
+.visit h3 {
+  font-size: clamp(32px, 2.7vw, 50px);
+  margin-bottom: 10px;
+}
+.visit .lead > p:first-child,
+.leadDialog .lead > p:first-child {
+  color: #725126;
+}
+.lead input,
+.lead select {
+  transition: border-color 0.3s;
+}
+.lead .cta:disabled {
+  opacity: 0.82;
+}
+.leadDialog {
+  border-top: 3px solid var(--light);
+  width: min(94vw, 540px);
+  background: linear-gradient(145deg, #f1e8d8, var(--paper) 36%);
+}
+.leadDialog .dialogBody {
+  padding: clamp(26px, 3vw, 44px);
+}
+.leadDialog .label {
+  padding-right: 35px;
+}
+.leadDialog h2 {
+  line-height: 1.02;
+  font-weight: 400;
+}
+.leadDialog .close {
+  border-color: #a07d4d66;
+}
+.mobileMenu {
+  min-height: 100dvh;
+  background: linear-gradient(140deg, #0c343b, #08242e);
+  border-right: 1px solid #c9a76755;
+}
+.mobileMenu .dialogBody {
+  padding-top: max(36px, env(safe-area-inset-top));
+}
+.mobileMenu .close {
+  top: max(20px, env(safe-area-inset-top));
+  right: 20px;
+}
+.mobileMenu nav a:before {
+  color: var(--light);
+}
+.viewerBar button,
+.viewerBar a {
+  transition:
+    color 0.25s,
+    background 0.25s;
+}
+.viewerBar button:not(:disabled):hover,
+.viewerBar a:hover {
+  background: #ffffff16;
+  color: var(--light);
+}
+.viewer .viewerBar {
+  border-bottom: 1px solid #ffffff1f;
+}
+.viewer .arrows {
+  background: #092125;
+}
+.viewer .viewerLoading {
+  background: var(--pine);
+  color: var(--paper);
+}
+@media (min-width: 1000px) {
+  .clubGrid figcaption h3 {
+    font-size: clamp(41px, 3.65vw, 72px);
+    margin-bottom: 5px;
+  }
+  .clubGrid figcaption > div:first-child {
+    padding-left: 20px;
+    border-left: 1px solid #edce8b;
+  }
+  .clubGrid .arrows {
+    gap: 18px;
+  }
+  .gallery .mosaic button {
+    max-width: 69%;
+    height: clamp(290px, 25.5vw, 468px);
+  }
+  .gallery .mosaic:not(.count2) button:nth-child(even) {
+    height: clamp(232px, 21vw, 390px);
+  }
+  .gallery .mosaic[data-collection="Architecture"] button:first-child {
+    aspect-ratio: 1828/828;
+  }
+  .gallery .mosaic[data-collection="Architecture"] button:first-child img {
+    width: 100%;
+  }
+  .faq > div:first-child {
+    position: sticky;
+    top: calc(var(--header) + 34px);
+  }
+}
+@media (max-width: 800px) {
+  .heroFoot button:first-child,
+  .heroFoot button:last-child {
+    min-height: 44px;
+  }
+  .overview .split h2 {
+    font-size: clamp(46px, 10.6vw, 68px);
+  }
+  .overview .stats {
+    padding-block: 16px;
+  }
+  .overview .stats strong {
+    font-size: clamp(36px, 8.6vw, 52px);
+  }
+  .clubGrid figcaption h3 {
+    font-size: clamp(25px, 6.5vw, 36px);
+  }
+  .clubGrid figcaption p {
+    line-height: 1.5;
+  }
+  .plans .wrap > .tabs button {
+    font-size: clamp(17px, 4.7vw, 23px);
+    padding: 10px 2px;
+  }
+  .plans .wrap > .tabs button span {
+    font-size: 9px;
+  }
+  .gallery .mosaic span {
+    font-size: 19px;
+  }
+  .gallery .mosaic[data-collection="Architecture"] {
+    align-items: start;
+  }
+  .gallery .mosaic[data-collection="Architecture"] button {
+    height: auto;
+    aspect-ratio: 1828/828;
+  }
+  .gallery .mosaic[data-collection="Architecture"] button:not(:first-child) {
+    aspect-ratio: 1.65;
+  }
+  .gallery .mosaic[data-collection="Architecture"] {
+    align-items: center;
+  }
+  .gallery .galleryEnd small {
+    max-width: 60%;
+  }
+  .visit .wrap.split {
+    grid-template-columns: 1fr;
+    padding-block: 0;
+    width: 100%;
+  }
+  .visit .visitView {
+    padding: clamp(25px, 6vw, 42px);
+    min-height: clamp(260px, 66vw, 420px);
+  }
+  .visit .visitView h2 {
+    font-size: 46px;
+  }
+  .visit .wrap.split > div:nth-child(2) {
+    padding: 30px var(--gutter);
+    background: var(--sand);
+  }
+  .visit .lead .notice {
+    margin-top: 16px;
+  }
+  .visit .lead input:not([type="checkbox"]) {
+    margin-bottom: 13px;
+  }
+  .leadDialog .dialogBody {
+    padding: 32px 22px 22px;
+  }
+  .leadDialog .label {
+    font-size: 10px;
+  }
+  .leadDialog h2 {
+    font-size: 38px;
+    max-width: 95%;
+  }
+}
+/* One entrance per section. Selecting an item restarts only its changing content. */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes liftCopy {
+    from {
+      opacity: 0;
+      transform: translate3d(0, 14px, 0);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes drawImage {
+    from {
+      clip-path: inset(95% 0 0);
+      transform: scale(1.045);
+    }
+    to {
+      clip-path: inset(0);
+      transform: none;
+    }
+  }
+  @keyframes openPanorama {
+    from {
+      clip-path: inset(16% 0);
+    }
+    to {
+      clip-path: inset(0);
+    }
+  }
+  @keyframes swapScene {
+    from {
+      opacity: 0.42;
+      transform: scale(1.04);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes changeSheet {
+    from {
+      opacity: 0.38;
+      transform: translate3d(8px, 0, 0);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes menuIn {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: none;
+    }
+  }
+  @keyframes veil {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes ruleIn {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: none;
+    }
+  }
+  header.solid nav,
+  header.solid .logo {
+    animation: liftCopy 0.4s ease-out backwards;
+  }
+  .mobileMenu[open] {
+    animation: menuIn 0.48s cubic-bezier(0.17, 0.78, 0.18, 1) backwards;
+  }
+  dialog[open]::backdrop {
+    animation: veil 0.3s ease-out;
+  }
+  .mobileMenu[open] nav a {
+    animation: liftCopy 0.45s 0.18s ease-out backwards;
+  }
+  .mobileMenu[open] nav a:nth-child(n + 4) {
+    animation-delay: 0.24s;
+  }
+  .mobileMenu[open] nav a:nth-child(n + 7) {
+    animation-delay: 0.3s;
+  }
+  .leadDialog[open] {
+    animation: liftCopy 0.38s cubic-bezier(0.23, 0.65, 0.2, 1);
+  }
+  .viewer[open] {
+    animation: veil 0.23s ease-out;
+  }
+  .overview h2.inView span,
+  .overview h2.inView em,
+  .pad:not(.overview) h2.inView,
+  .design.inView > div,
+  .mapArea.inView,
+  .footGrid.inView > div,
+  .progressRow.inView h3,
+  .poster.inView h2,
+  .poster.inView .play {
+    animation: liftCopy 0.72s cubic-bezier(0.2, 0.7, 0.25, 1) backwards;
+  }
+  .overview h2.inView em,
+  .poster.inView .play,
+  .footGrid.inView > div:last-child {
+    animation-delay: 0.14s;
+  }
+  .introPhoto.inView img,
+  .pair.inView img,
+  .design.inView > img,
+  .visit.inView .visitView img {
+    animation: drawImage 1.05s cubic-bezier(0.19, 0.78, 0.23, 1) backwards;
+  }
+  .pair.inView img + img {
+    animation-delay: 0.14s;
+  }
+  .stats.inView > div,
+  .wetlands.inView > div,
+  .resData.inView dd,
+  .resData.inView .amount strong,
+  .clubGrid.inView figcaption :is(h3, p),
+  .planGrid.inView h3,
+  .viewerBar > span {
+    animation: liftCopy 0.54s 0.06s cubic-bezier(0.23, 0.68, 0.24, 1) backwards;
+  }
+  .stats.inView > div:nth-child(2),
+  .resData.inView dl > div:nth-child(2) dd {
+    animation-delay: 0.11s;
+  }
+  .stats.inView > div:nth-child(3),
+  .resData.inView dl > div:nth-child(3) dd,
+  .clubGrid.inView figcaption p {
+    animation-delay: 0.16s;
+  }
+  .stats.inView > div:nth-child(4),
+  .resData.inView dl > div:nth-child(4) dd,
+  .wetlands.inView > div {
+    animation-delay: 0.21s;
+  }
+  .resData.inView .amount strong {
+    display: inline-block;
+    animation-delay: 0.24s;
+  }
+  .wetlands.inView,
+  .clubGrid.inView {
+    animation: openPanorama 0.92s cubic-bezier(0.24, 0.72, 0.24, 1) backwards;
+  }
+  .homeVisual.inView .resPhoto:not(.layoutView) img,
+  .clubGrid.inView .clubStage img,
+  .progressRow.inView .drawing img {
+    animation: swapScene 0.76s cubic-bezier(0.24, 0.66, 0.21, 1);
+  }
+  .homeVisual.inView .layoutView img,
+  .planGrid.inView .drawing img,
+  .zoom img,
+  .progressRow.inView .thumbs {
+    animation: changeSheet 0.43s ease-out;
+  }
+  .gallery.inView .mosaic button {
+    animation: liftCopy 0.64s cubic-bezier(0.23, 0.68, 0.24, 1) backwards;
+  }
+  .gallery.inView .mosaic button:nth-child(2) {
+    animation-delay: 0.1s;
+  }
+  .gallery.inView .mosaic button:nth-child(n + 3) {
+    animation-delay: 0.2s;
+  }
+  .gallery.inView .mosaic button:focus-visible {
+    animation: none;
+  }
+  .clubList[open] ul,
+  details[open] > p {
+    animation: liftCopy 0.38s ease-out;
+  }
+  .footGrid.inView nav {
+    animation: veil 0.75s 0.15s backwards;
+  }
+  .plans .wrap > .tabs button[aria-pressed="true"]:after {
+    display: block;
+    transform-origin: left;
+    background: var(--light);
+    animation: ruleIn 0.45s ease-out;
+  }
+}

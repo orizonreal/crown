@@ -2277,7 +2277,12 @@
     "optimized": [
       "public/media/hero-640.webp",
       "public/media/hero-1280.webp",
-      "public/media/hero-1828.webp"
+      "public/media/hero-1828.webp",
+      "public/media/skyline.svg",
+      "public/media/elevation-800.avif",
+      "public/media/elevation-1200.avif",
+      "public/media/elevation-1600.avif",
+      "public/media/elevation-1828.avif"
     ]
   },
   {

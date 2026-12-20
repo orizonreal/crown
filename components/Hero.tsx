@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { nav, price, location, name } from "@/data/project";
 import { Photo, Icon, Logo, Dialog } from "./ui";
-import { useEnquiry } from "./Lead";
+import { ContactLinks, useEnquiry } from "./Lead";
 
 export function Links({
   close,
@@ -27,6 +27,21 @@ export function Links({
 }
 export default function Hero({ watch }: { watch: () => void }) {
   const [menu, setMenu] = useState(false);
+  const closeMenu = () => {
+    const panel =
+      document.querySelector<HTMLDialogElement>("dialog.mobileMenu");
+    if (!panel || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setMenu(false);
+      return;
+    }
+    if (panel.dataset.closing) return;
+    panel.dataset.closing = "true";
+    panel.animate([{ transform: "none" }, { transform: "translateX(-100%)" }], {
+      duration: 230,
+      easing: "ease-in",
+      fill: "forwards",
+    }).onfinish = () => setMenu(false);
+  };
   const [active, setActive] = useState("");
   const [solid, setSolid] = useState(false);
   const enquire = useEnquiry();
@@ -38,7 +53,9 @@ export default function Hero({ watch }: { watch: () => void }) {
       setActive(
         sections.find(
           (s) =>
-            s && s.getBoundingClientRect().top <= window.innerHeight * 0.29,
+            s &&
+            s.getBoundingClientRect().top <=
+              Math.max(106, window.innerHeight * 0.2),
         )?.id || "",
       );
       setSolid(scrollY > 60);
@@ -46,7 +63,11 @@ export default function Hero({ watch }: { watch: () => void }) {
     };
     read();
     window.addEventListener("scroll", read, { passive: true });
-    return () => window.removeEventListener("scroll", read);
+    window.addEventListener("resize", read);
+    return () => {
+      window.removeEventListener("scroll", read);
+      window.removeEventListener("resize", read);
+    };
   }, []);
   return (
     <>
@@ -67,29 +88,27 @@ export default function Hero({ watch }: { watch: () => void }) {
         <nav aria-label="Main">
           <Links active={active} />
         </nav>
+        <ContactLinks placement="header" />
         <button className="headerBtn" onClick={() => enquire()}>
           Enquire now <Icon />
         </button>
       </header>
       {menu && (
-        <Dialog
-          kind="mobileMenu"
-          label="Navigation"
-          onClose={() => setMenu(false)}
-        >
-          <Logo close={() => setMenu(false)} />
+        <Dialog kind="mobileMenu" label="Navigation" onClose={closeMenu}>
+          <Logo close={closeMenu} />
           <nav aria-label="Mobile">
-            <Links close={() => setMenu(false)} />
-            <a href="#films" onClick={() => setMenu(false)}>
+            <Links close={closeMenu} />
+            <a href="#films" onClick={closeMenu}>
               Project films
             </a>
-            <a href="#updates" onClick={() => setMenu(false)}>
+            <a href="#updates" onClick={closeMenu}>
               Construction
             </a>
-            <a href="#faq" onClick={() => setMenu(false)}>
+            <a href="#faq" onClick={closeMenu}>
               FAQs
             </a>
           </nav>
+          <ContactLinks placement="menu" />
         </Dialog>
       )}
       <section className="hero dark" id="home" aria-label={name}>
@@ -122,7 +141,7 @@ export default function Hero({ watch }: { watch: () => void }) {
         </div>
         <div className="heroFacts">
           <div className="heroDetail">
-            <span>Luxury residences</span>3 &amp; 4 BHK
+            <span>Luxury Residences</span>3 &amp; 4 BHK
           </div>
           <div className="heroDetail">
             <span>Starting from</span>
@@ -134,10 +153,10 @@ export default function Hero({ watch }: { watch: () => void }) {
         <div className="heroBase">
           <p className="address">
             <Icon type="pin" />
-            {location}
+            {location.replace(", off", ", Off")}
           </p>
           <button className="cta" onClick={() => enquire(1)}>
-            Book a private site visit{" "}
+            Book a Private Site Visit{" "}
             <i>
               <Icon />
             </i>
@@ -148,14 +167,14 @@ export default function Hero({ watch }: { watch: () => void }) {
             <i>
               <Icon type="play" />
             </i>{" "}
-            Watch film
+            Watch Project Film
           </button>
           <a href="#overview" aria-label="Discover the project overview">
             <span>Discover</span>
             <Icon type="down" />
           </a>
           <button onClick={() => enquire(2)}>
-            Request brochure <Icon type="save" />
+            Request Brochure <Icon type="save" />
           </button>
         </div>
       </section>

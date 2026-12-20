@@ -7,6 +7,7 @@ export function Viewer({ album, close }: { album: Album; close: () => void }) {
   const { slides, download } = album;
   const [index, setIndex] = useState(album.index);
   const item = slides[index];
+  const [loaded, setLoaded] = useState("");
   const [zoom, setZoom] = useState(1);
   const frame = useRef<HTMLDivElement>(null);
   const fingers = useRef(new Map<number, { x: number; y: number }>());
@@ -26,12 +27,31 @@ export function Viewer({ album, close }: { album: Album; close: () => void }) {
   function scale(value: number) {
     const z = Math.min(5, Math.max(1, value)),
       box = frame.current;
-    if (box) {
+    if (box && zoom !== z) {
+      const oldLeft = box.scrollLeft,
+        oldTop = box.scrollTop;
       const x = (box.scrollLeft + box.clientWidth / 2) / zoom,
         y = (box.scrollTop + box.clientHeight / 2) / zoom;
+      const animate =
+        !fingers.current.size &&
+        !matchMedia("(prefers-reduced-motion: reduce)").matches;
       requestAnimationFrame(() => {
         box.scrollLeft = x * z - box.clientWidth / 2;
         box.scrollTop = y * z - box.clientHeight / 2;
+        if (animate) {
+          const dx = box.scrollLeft - oldLeft,
+            dy = box.scrollTop - oldTop;
+          box.firstElementChild?.animate(
+            [
+              {
+                transformOrigin: "0 0",
+                transform: `translate(${dx}px,${dy}px) scale(${zoom / z})`,
+              },
+              { transformOrigin: "0 0", transform: "none" },
+            ],
+            { duration: 240, easing: "cubic-bezier(.22,.68,.22,1)" },
+          );
+        }
       });
     }
     setZoom(z);
@@ -88,8 +108,15 @@ export function Viewer({ album, close }: { album: Album; close: () => void }) {
   return (
     <Dialog label="Image viewer" kind="viewer" onClose={close}>
       <div className="viewerBar">
-        <span>{item.title}</span>
+        <span key={item.id}>{item.title}</span>
         <div>
+          <button
+            className="fit"
+            aria-label="Fit to screen"
+            onClick={() => scale(1)}
+          >
+            Fit
+          </button>
           <button
             aria-label="Zoom out"
             onClick={() => scale(zoom - 0.5)}
@@ -117,6 +144,11 @@ export function Viewer({ album, close }: { album: Album; close: () => void }) {
           )}
         </div>
       </div>
+      {loaded !== item.id && (
+        <span role="status" className="viewerLoading">
+          Loading detail…
+        </span>
+      )}
       <div
         ref={frame}
         className="zoom"
@@ -127,7 +159,14 @@ export function Viewer({ album, close }: { album: Album; close: () => void }) {
         onDoubleClick={() => scale(zoom === 1 ? 2 : 1)}
       >
         <div style={{ width: zoom * 100 + "%", height: zoom * 100 + "%" }}>
-          <Photo key={item.id} id={item.id} priority full alt={item.title} />
+          <Photo
+            key={item.id}
+            id={item.id}
+            priority
+            full
+            alt={item.title}
+            ready={() => setLoaded(item.id)}
+          />
         </div>
       </div>
       {slides.length > 1 && (

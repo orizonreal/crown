@@ -47,6 +47,7 @@ try {
         );
         for (const meta of data) {
           filesUsed.add("public" + meta.src);
+          filesUsed.add("public" + meta.selected);
           const size = meta.w / meta.h,
             original = meta.natural / meta.naturalH;
           if (!meta.w || !meta.h) continue;
@@ -75,16 +76,12 @@ try {
       for (const [id, css] of Object.entries({
         residences: ".resPhoto",
         gallery: ".mosaic",
-        amenities: ".clubGrid",
+        amenities: ".clubStage",
         updates: ".progressRow",
         films: ".poster",
       })) {
         const tabs = p.locator(
-          "#" +
-            id +
-            (id === "films"
-              ? " .filmStrip button"
-              : " .wrap>.tabs button, #" + id + ">.tabs button"),
+          "#" + id + (id === "films" ? " .filmStrip button" : " .tabs button"),
         );
         assert((await tabs.count()) > 0, id);
         for (const [n, b] of (await tabs.all()).entries()) {
@@ -100,9 +97,22 @@ try {
             await p.locator(".photoBar button").click();
             await record(css + " img", group + " alternate");
           }
-          if (id === "amenities")
-            for (const item of await p.locator(".clubGrid li").allInnerTexts())
+          if (id === "amenities") {
+            await p.locator(".clubList summary").click();
+            for (const item of await p.locator(".clubList li").allInnerTexts())
               amenityNames.add(item);
+            const next = p.locator(".clubGrid .arrows button").last();
+            const count = Number(
+              (await p.locator(".clubGrid .arrows span").innerText())
+                .match(/\d+/g)
+                .at(-1),
+            );
+            assert(count >= 2);
+            for (let j = 1; j < count; j++) {
+              await next.click();
+              await record(css + " img", group + " " + (j + 1));
+            }
+          }
           if (id === "updates")
             for (const thumb of await p.locator(".thumbs button").all()) {
               await thumb.click();
@@ -122,7 +132,9 @@ const external = JSON.parse(fs.readFileSync("audit/external.json"));
 const pdf = JSON.parse(fs.readFileSync("audit/booklet.json"));
 const rows = JSON.parse(fs.readFileSync("asset-inventory.json"));
 const before = JSON.parse(fs.readFileSync("audit/inventory-before.json"));
-const project = fs.readFileSync("data/project.ts", "utf8");
+const project =
+  fs.readFileSync("data/project.ts", "utf8") +
+  fs.readFileSync("data/editorial.json", "utf8");
 assert.equal(rows.length, 326);
 assert.deepEqual(
   rows.map((a) => a.url),
@@ -197,7 +209,7 @@ function classify(r, rendered) {
       "Alternate banner",
       "Twilight elevation and wetlands sky used in hero",
     ];
-  if(local.includes("view.png"))
+  if (local.includes("view.png"))
     return ["Archive tour tile", "Only the confirmed exterior tour is linked"];
   if (local.endsWith(".jpg") && /terior\//.test(local))
     return ["Thumbnail", "Larger WebP used"];
@@ -217,15 +229,20 @@ for (const [i, r] of rows.entries()) {
   const paths = [...new Set([r.local, ...(r.optimized || [])].filter(Boolean))];
   const media = [];
   for (const f of paths) media.push(await inspect(f));
-  if (r.category==="Plan"){
-    const page=Number(r.url.split("#page=")[1])
-    const [webp,reference]=await Promise.all([r.local,"research/plans/"+page+".png"].map(path=>sharp(path).greyscale().raw().toBuffer()))
-    assert.equal(webp.length,reference.length)
-    let diff=0
-    for(let j=0;j<webp.length;j++) diff+=Math.abs(webp[j]-reference[j])
-    const mean=diff/webp.length
-    assert(mean<2,"Drawing mismatch on page "+page)
-    media[0].meanLuminanceError=Number(mean.toFixed(4))
+  if (r.category === "Plan") {
+    const page = Number(r.url.split("#page=")[1]);
+    const [webp, reference] = await Promise.all(
+      [r.local, "research/plans/" + page + ".png"].map((path) =>
+        sharp(path).greyscale().raw().toBuffer(),
+      ),
+    );
+    assert.equal(webp.length, reference.length);
+    let diff = 0;
+    for (let j = 0; j < webp.length; j++)
+      diff += Math.abs(webp[j] - reference[j]);
+    const mean = diff / webp.length;
+    assert(mean < 2, "Drawing mismatch on page " + page);
+    media[0].meanLuminanceError = Number(mean.toFixed(4));
   }
   const pathsInPage = paths.filter((f) => filesUsed.has(f));
   const [status, note] = classify(r, pathsInPage.length);

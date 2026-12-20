@@ -1,3 +1,4 @@
+import previews from "@/data/previews.json";
 import media from "@/data/media.json";
 import { name } from "@/data/project";
 import { useEffect, useRef, type ReactNode } from "react";
@@ -15,6 +16,7 @@ export function Photo({
   priority = false,
   className = "",
   full = false,
+  ready,
 }: {
   id: string;
   alt?: string;
@@ -22,13 +24,29 @@ export function Photo({
   priority?: boolean;
   className?: string;
   full?: boolean;
+  ready?: () => void;
 }) {
   const { width, height, widths } = info(id);
+  const preview = previews[id as keyof typeof previews];
   return (
     <img
       width={width}
       height={height}
       className={className}
+      onLoad={ready}
+      onError={ready}
+      style={
+        full || preview
+          ? {
+              backgroundImage: full
+                ? "url(/media/" + id + "-" + widths[0] + ".webp)"
+                : "url(" + preview + ")",
+              backgroundRepeat: "no-repeat",
+              backgroundSize: full ? "contain" : "cover",
+              backgroundPosition: "center",
+            }
+          : undefined
+      }
       alt={alt}
       loading={priority ? "eager" : "lazy"}
       decoding={priority ? "sync" : "async"}
@@ -53,6 +71,10 @@ export function Logo({ close }: { close?: () => void } = {}) {
   );
 }
 const paths = {
+  phone:
+    "M7.9 3.2a1.5 1.5 0 0 0-1.5-.9H3.9A1.7 1.7 0 0 0 2.2 4c.7 9.6 8.2 17.1 17.8 17.8a1.7 1.7 0 0 0 1.7-1.7v-2.5a1.5 1.5 0 0 0-.9-1.5l-4.1-1.8a1.5 1.5 0 0 0-1.7.3l-1.7 1.7a15.5 15.5 0 0 1-5.6-5.6L9.4 9a1.5 1.5 0 0 0 .3-1.7Z",
+  whatsapp:
+    "M3 21.2l1.3-4.7a9.4 9.4 0 1 1 3.4 3.4L3 21.2ZM9 7.4c-.9 0-1.6 1.3-1.6 2.3 0 2.5 4.2 6.8 7 6.8 1.2 0 2.3-.7 2.4-1.9l-2.7-1.3-1.2 1.1a8.6 8.6 0 0 1-3.1-3.1l1-1.3L9.6 7.4Z",
   arrow: "M3 12h18m-7-7 7 7-7 7",
   out: "M5 19 19 5M6 5h13v13",
   plus: "M3 12h18M12 3v18",
@@ -93,17 +115,20 @@ export function Tabs({
   active,
   select,
   label,
+  annotation,
 }: {
   items: string[];
   active: string;
   select: (id: string) => void;
   label: string;
+  annotation?: (id: string, index: number) => ReactNode;
 }) {
   return (
     <div className="tabs" role="group" aria-label={label}>
-      {items.map((t) => (
+      {items.map((t, i) => (
         <button key={t} aria-pressed={active === t} onClick={() => select(t)}>
           {t}
+          {annotation?.(t, i)}
         </button>
       ))}
     </div>
@@ -154,7 +179,10 @@ export function Dialog({
       ref={ref}
       aria-label={label}
       className={kind}
-      onCancel={onClose}
+      onCancel={(event) => {
+        event.preventDefault();
+        onClose();
+      }}
       onClick={(e) => {
         if (e.currentTarget === e.target) onClose();
       }}

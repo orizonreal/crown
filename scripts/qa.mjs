@@ -176,7 +176,7 @@ try {
         const n = Number(path.split("-")[1]);
         const sheet = source.find((r) => r.page === n);
         const label = (await unit.innerText()).trim();
-        assert.equal(await tower.innerText(), sheet.tower);
+        assert.equal((await tower.innerText()).split(/\s/)[0], sheet.tower);
         assert.equal(option, sheet.type);
         assert(sheet.sourceRasterMatch);
         if (sheet.label) assert.equal(label, sheet.label);

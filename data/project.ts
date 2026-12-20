@@ -248,13 +248,13 @@ export const gallery = {
   },
 };
 export const films = [
-  ["Project film", "yyZe_G0SMJY", "panorama"],
-  ["Sky Club", "SFItXwvpmkg", "pool"],
-  ["Connectivity", "5js-bTrNZDk", "arrival"],
+  ["Full project walkthrough", "yyZe_G0SMJY", "panorama"],
+  ["Sky Club lifestyle", "SFItXwvpmkg", "pool"],
+  ["Where wetlands meet work", "5js-bTrNZDk", "arrival"],
   ["Project teaser", "VtPhuH4cZbU", "banner"],
-  ["Testimonial 01", "vwIefPNXdzk", "living"],
-  ["Testimonial 02", "rlrXq6M9eEs", "elevation"],
-  ["Testimonial 03", "9XabiRSvRr0", "cafe"],
+  ["Why this home felt right", "vwIefPNXdzk", "living"],
+  ["A horizon of possibilities", "rlrXq6M9eEs", "elevation"],
+  ["The location that sealed the deal", "9XabiRSvRr0", "cafe"],
 ];
 export const updates = {
   "November 2026": ["Nov", 8],

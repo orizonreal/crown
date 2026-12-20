@@ -1,13 +1,14 @@
-import { useState } from "react";
+import { useContext, useState } from "react";
 import { homes, specs } from "@/data/project";
-import { Label, Photo, Tabs, Icon, original } from "./ui";
-import { useEnquiry } from "./Lead";
+import { Photo, Tabs, Icon, original } from "./ui";
+import { Preference, useEnquiry } from "./Lead";
 import type { Show } from "./Viewer";
 
 export function Residences({ choose }: { choose: (page: number) => void }) {
   const [index, setIndex] = useState(0),
     h = homes[index],
     enquire = useEnquiry();
+  const remember = useContext(Preference);
   const [layout, setLayout] = useState(false);
   const options = homes.map(
     (h) => h.tower + " · " + h.bhk + " BHK" + "\n" + h.baths + " toilets",
@@ -15,16 +16,19 @@ export function Residences({ choose }: { choose: (page: number) => void }) {
   return (
     <section className="pad residences" id="residences">
       <div className="wrap">
-        <Label>Residences & pricing</Label>
         <h2>
-          The <em>residences</em>
+          Residences <em>& prices</em>
         </h2>
         <Tabs
           label="Choose residence"
+          annotation={(_, i) => (
+            <span className="comparePrice">From ₹{homes[i].price} Cr*</span>
+          )}
           active={options[index]}
           items={options}
           select={(id) => {
             const next = options.indexOf(id);
+            remember(next);
             setLayout(next === 2);
             setIndex(next);
           }}
@@ -80,7 +84,7 @@ export function Residences({ choose }: { choose: (page: number) => void }) {
             <h3>
               {h.bhk} BHK <em>Residence</em>
             </h3>
-            <dl>
+            <dl key={index}>
               {Object.entries({
                 "Super built-up": h.area,
                 Carpet: h.carpet,
@@ -93,7 +97,7 @@ export function Residences({ choose }: { choose: (page: number) => void }) {
                 </div>
               ))}
             </dl>
-            <p className="amount">
+            <p className="amount" key={h.price}>
               From{" "}
               <strong>
                 <b>₹</b>
@@ -214,12 +218,16 @@ export function Plans({
   return (
     <section className="plans pad" id="plans">
       <div className="wrap">
-        <Label>Site &amp; unit layouts</Label>
         <h2>
           Master &amp; <em>floor plans</em>
         </h2>
         <Tabs
           label="Tower"
+          annotation={(t) =>
+            t === "Master plan" ? null : (
+              <span>{t === "T2" || t === "T4" ? "On offer" : "Reference"}</span>
+            )
+          }
           items={towers}
           active={p.tower}
           select={(t) => setPage(plans.find((o) => o.tower === t)!.page)}
@@ -227,6 +235,7 @@ export function Plans({
         <div className="planGrid" data-sheet={page}>
           <button
             className="drawing"
+            style={{ backgroundImage: "url(/media/" + slide.id + "-640.webp)" }}
             aria-label={"Enlarge " + slide.title}
             onClick={() => show({ slides, index, download: true })}
           >
@@ -248,7 +257,9 @@ export function Plans({
                   ? "Project reference"
                   : "Offered configuration"}
             </p>
-            <h3>{page === 4 ? "The site" : "Tower " + p.tower}</h3>
+            <h3 key={p.tower}>
+              {page === 4 ? "The site" : "Tower " + p.tower}
+            </h3>
             {page !== 4 && (
               <>
                 <label>

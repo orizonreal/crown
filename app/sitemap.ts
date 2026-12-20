@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
-import { partner } from "@/data/partner";
+import { publicationOrigin } from "@/data/publication";
 export default function sitemap(): MetadataRoute.Sitemap {
-  return partner.domain ? [{ url: partner.domain + "/" }] : [];
+  const domain = publicationOrigin();
+  return domain ? [{ url: domain + "/" }] : [];
 }

@@ -37,7 +37,7 @@ function Overview() {
           <div>
             <Label>Crown at Aquaview</Label>
             <h2>
-              An address <em>by the water</em>
+              <span>An address</span> <em>by the water</em>
             </h2>
             <p>
               Crown rises beside the East Kolkata Wetlands, just off Sector V in
@@ -88,77 +88,39 @@ function Overview() {
     </>
   );
 }
-function Team() {
+function Architecture() {
   return (
-    <>
-      <section className="design dark">
-        <Photo
-          id="skywalk"
-          alt="The rooftop path between planting and the Sky Club"
-          sizes="(max-width: 800px) 105vw, max(50vw, 1100px)"
-        />
-        <div>
-          <Label>The designers</Label>
-          <h2>
-            Architecture <em>&amp; landscape</em>
-          </h2>
-          <h3>Sanon &amp; Sen Associates</h3>
-          <p>
-            The architects looked to the wetlands for the soft curves that trace
-            Crown’s roofline.
-          </p>
-          <h3>PLA Studio</h3>
-          <p>
-            The landscape designers linked areas for play, exercise and rest
-            with shaded paths and a raised walkway.
-          </p>
-        </div>
-      </section>
-      <Developer />
-    </>
-  );
-}
-function Developer() {
-  return (
-    <section className="developers pad wrap" id="developers">
-      <Label>The developers</Label>
-      <h2>
-        Sugam <em>Homes</em>
-      </h2>
-      <p>
-        Sugam Group has more than 35 years of experience and has completed over
-        25 projects spanning 11 million sq. ft. Its work in Kolkata includes
-        Sugam Habitat, Hungerford House and Sugam Business Park in Sector V.
-      </p>
-      <div className="logos">
-        {["Sugam", "Diamond Group", "Purti Homes", "Teej Group"].map(
-          (title, i) => (
-            <img
-              key={title}
-              src={
-                "/media/" +
-                (i === 3 ? "Teej-Logo.png" : "inn" + (i + 1) + ".svg")
-              }
-              alt={title}
-            />
-          ),
-        )}
+    <section className="design dark">
+      <Photo
+        id="skywalk"
+        alt="The rooftop path between planting and the Sky Club"
+        sizes="(max-width: 800px) 105vw, max(50vw, 1100px)"
+      />
+      <div>
+        <h2>
+          Architecture <em>&amp; landscape</em>
+        </h2>
+        <h3>Sanon &amp; Sen Associates</h3>
+        <p>
+          The architects looked to the wetlands for the soft curves that trace
+          Crown’s roofline.
+        </p>
+        <h3>PLA Studio</h3>
+        <p>
+          The landscape designers linked areas for play, exercise and rest with
+          shaded paths and a raised walkway.
+        </p>
       </div>
-      <p>
-        Sugam Group, Diamond Group, Purti Realty and Teej Group are the
-        development partners. Aarika Construction LLP is the registered
-        promoter.
-      </p>
     </section>
   );
 }
 function Footer() {
+  const enquire = useEnquiry();
   return (
     <>
       <section id="contact" className="visit dark">
         <div className="wrap split pad">
-          <div>
-            <Label>Private site visit</Label>
+          <div className="visitView">
             <h2>
               Visit <em>Crown</em>
             </h2>
@@ -168,7 +130,7 @@ function Footer() {
             </p>
             <Photo
               id="arrival"
-              sizes="(max-width: 800px) 100vw, 50vw"
+              sizes="(max-width: 800px) 100vw, 54vw"
               alt="A landscaped entrance court at Crown"
             />
           </div>
@@ -180,7 +142,6 @@ function Footer() {
       </section>
       <section id="faq" className="faq wrap pad">
         <div>
-          <Label>FAQs</Label>
           <h2>
             Your questions, <em>answered</em>
           </h2>
@@ -197,57 +158,89 @@ function Footer() {
       <footer className="dark">
         <div className="wrap">
           <div className="footGrid">
-            <div>
+            <div className="footBrand">
               <Logo />
-              <p>{location}</p>
-              <a href={registry} target="_blank" rel="noreferrer">
-                {rera} <Icon />
-              </a>
+              <p>{location.replace("Sector V", "Sector\u00a0V")}</p>
             </div>
             <nav aria-label="Footer">
+              <h3>Quick links</h3>
               <Links />
+              <a href="#films">Films</a>
               <a href="#faq">FAQs</a>
             </nav>
-            <div>
-              <h3>{partner.name || "Authorised channel partner"}</h3>
-              <p>
-                This website is operated by{" "}
-                {partner.name || "an authorised channel partner"} independently
-                of the developer. All enquiries go to the channel partner.
-              </p>
-              {partner.registration && (
-                <p>Agent registration · {partner.registration}</p>
-              )}
-              <ContactLinks />
+            <div className="footContact">
+              <h3>Get in touch</h3>
+              <ContactLinks placement="footer" />
+            </div>
+            <div className="footVisit">
+              <h3>Private site visit</h3>
+              <button type="button" className="cta" onClick={() => enquire(1)}>
+                Book a visit <Icon />
+              </button>
             </div>
           </div>
-          <Privacy />
-          <details>
-            <summary>Terms & disclaimers</summary>
+          <div className="footLegal">
+            <div className="registration">
+              <a href={registry} target="_blank" rel="noopener noreferrer">
+                RERA {rera}
+                <Icon />
+              </a>
+              <span>Registered promoter · Aarika Construction LLP</span>
+              {partner.registration && (
+                <span>Agent registration · {partner.registration}</span>
+              )}
+            </div>
             <p>
-              Crown and Crown at Aquaview refer to the same project. The project
-              shares a sanctioned plan and certain installations, common areas
-              and amenities with Ideal Aquaview. Refer to the agreement for
-              shared-use arrangements.
+              {partner.name
+                ? partner.name + ", the authorised channel partner, operates"
+                : "An authorised channel partner operates"}{" "}
+              this site independently of the developer and receives all
+              enquiries.
             </p>
-            <p>
-              *Starting prices are indicative, subject to availability and
-              change. Obtain a written quote for your unit. Images and renders
-              are artists’ impressions or illustrations, except dated site
-              photographs. Furniture, décor, landscaping and views are
-              illustrative. Furnishings are excluded. Check current approved
-              plans, areas and specifications before purchase. Travel distances
-              are approximate.
-            </p>
-            <p>
-              This material is for information only and does not constitute an
-              offer or contract. The executed sale agreement governs any
-              purchase. Project assets belong to their respective owners.
-            </p>
-          </details>
+          </div>
+          <div className="footPolicies">
+            <Privacy />
+            <details>
+              <summary>Disclaimer</summary>
+              <p>
+                Crown and Crown at Aquaview refer to the same project. The
+                project shares a sanctioned plan and certain installations,
+                common areas and amenities with Ideal Aquaview. Refer to the
+                agreement for shared-use arrangements.
+              </p>
+              <p>
+                *Starting prices are indicative, subject to availability and
+                change. Obtain a written quote for your unit. Images and renders
+                are artists’ impressions or illustrations, except dated site
+                photographs. Furniture, décor, landscaping and views are
+                illustrative. Furnishings are excluded. Check current approved
+                plans, areas and specifications before purchase. Travel
+                distances are approximate.
+              </p>
+              <p>
+                This material is for information only and does not constitute an
+                offer or contract. The executed sale agreement governs any
+                purchase. Project assets belong to their respective owners.
+              </p>
+            </details>
+          </div>
           <div className="end">
-            <span>{name} · Kolkata</span>
-            <a href="#home">Back to top ↑</a>
+            <span>
+              © {new Date().getFullYear()} {name}
+            </span>
+            <span>
+              Designed &amp; Developed by{" "}
+              <a
+                href="https://dishanwebwing.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Dishan Webwing <Icon />
+              </a>
+            </span>
+            <a href="#home" className="toTop" aria-label="Back to top">
+              <Icon type="down" />
+            </a>
           </div>
         </div>
       </footer>
@@ -256,40 +249,51 @@ function Footer() {
 }
 function useMotion() {
   useEffect(() => {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const motion = matchMedia("(prefers-reduced-motion: reduce)");
+    if (motion.matches || !("IntersectionObserver" in window)) return;
+    const counters = new Map<HTMLElement, number>();
+    const format = new Intl.NumberFormat("en-IN");
     const observer = new IntersectionObserver(
-      (entries) =>
-        entries.forEach(({ target, isIntersecting }) => {
-          if (!isIntersecting) return;
+      (entries) => {
+        for (const { target, isIntersecting } of entries) {
+          if (!isIntersecting) continue;
           observer.unobserve(target);
-          target.animate(
-            [
-              { opacity: 0, transform: "translateY(22px)" },
-              { opacity: 1, transform: "none" },
-            ],
-            { duration: 580, easing: "ease-out" },
-          );
+          target.classList.add("inView");
           target.querySelectorAll<HTMLElement>("[data-count]").forEach((el) => {
             const start = performance.now(),
               value = Number(el.dataset.count);
-            function count(now: number) {
-              const t = Math.max(0, Math.min(1, (now - start) / 900));
-              el.textContent = Math.round(
-                value * (1 - (1 - t) ** 3),
-              ).toLocaleString("en-IN");
-              if (t < 1) requestAnimationFrame(count);
-            }
-            requestAnimationFrame(count);
+            const count = (now: number) => {
+              const t = Math.min(1, Math.max(0, (now - start) / 900));
+              el.textContent = format.format(
+                Math.round(value * (1 - (1 - t) ** 3)),
+              );
+              if (t < 1) counters.set(el, requestAnimationFrame(count));
+              else counters.delete(el);
+            };
+            counters.set(el, requestAnimationFrame(count));
           });
-        }),
-      { rootMargin: "0px 0px -3% 0px" },
+        }
+      },
+      { rootMargin: "0px 0px -4% 0px" },
     );
     document
       .querySelectorAll(
-        ".pad h2,.stats,.introPhoto,.pair,.design>img,.clubGrid,.mosaic,.homeVisual,.logos,.mapArea",
+        ".pad h2,.stats,.introPhoto,.wetlands,.homeVisual,.resData,.clubGrid,.pair,.planGrid,.gallery,.poster,.mapArea,.design,.progressRow,.visit,.footGrid",
       )
       .forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+    const stop = () => {
+      observer.disconnect();
+      counters.forEach((id, el) => {
+        cancelAnimationFrame(id);
+        el.textContent = format.format(Number(el.dataset.count));
+      });
+      counters.clear();
+    };
+    motion.addEventListener("change", stop, { once: true });
+    return () => {
+      motion.removeEventListener("change", stop);
+      stop();
+    };
   }, []);
 }
 export default function Site({ enabled }: { enabled: boolean }) {
@@ -312,12 +316,12 @@ export default function Site({ enabled }: { enabled: boolean }) {
             document.getElementById("plans")?.scrollIntoView();
           }}
         />
-        <Amenities />
+        <Amenities show={setAlbum} />
         <Plans page={page} setPage={setPage} show={setAlbum} />
         <Gallery show={setAlbum} />
         <Cinema watch={setFilm} />
         <Connectivity show={setAlbum} />
-        <Team />
+        <Architecture />
         <Progress show={setAlbum} />
       </main>
       <Footer />

@@ -7,7 +7,13 @@ next-env.d.ts
 research/
 crown.html
 assets.json
+!audit/assets.json
 *.log
 
 
 Crown-at-Aquaview.zip
+Crown-visual-audit.zip
+
+audit/
+qa/
+.claude/

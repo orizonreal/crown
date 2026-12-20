@@ -7,36 +7,31 @@ import {
   type FormEvent,
   type ReactNode,
 } from "react";
+import { campaignFields, indianMobile } from "@/data/enquiry";
 import { partner } from "@/data/partner";
 import { configNames, intents, price, name, homes } from "@/data/project";
 import { Dialog, Icon, Label } from "./ui";
 type RequestInfo = { intent: number; home?: number; plan?: string };
 type Open = (intent?: number, home?: number, plan?: string) => void;
 const Enquiry = createContext<Open>(() => {});
+const PreferredHome = createContext<number | undefined>(undefined);
 const Connected = createContext(false);
+export const Preference = createContext<(home: number) => void>(() => {});
 export function useEnquiry() {
   return useContext(Enquiry);
 }
-const utm = [
-  "utm_source",
-  "utm_medium",
-  "utm_campaign",
-  "utm_term",
-  "utm_content",
-  "gclid",
-  "fbclid",
-];
 function campaign() {
   const params = new URLSearchParams(window.location.search);
   const tags = Object.fromEntries(
-    utm
+    campaignFields
       .filter((k) => params.has(k))
       .map((k) => [k, params.get(k)?.slice(0, 200)]),
   );
   try {
-    if (Object.keys(tags).length)
-      sessionStorage.setItem("crown:campaign", JSON.stringify(tags));
-    else return JSON.parse(sessionStorage.getItem("crown:campaign") || "{}");
+    const saved=JSON.parse(sessionStorage.getItem("crown:campaign") || "{}");
+    const combined={...saved,...tags};
+    if(Object.keys(tags).length)sessionStorage.setItem("crown:campaign",JSON.stringify(combined));
+    return combined;
   } catch {}
   return tags;
 }
@@ -48,23 +43,36 @@ export function EnquiryProvider({
   enabled: boolean;
 }) {
   const [request, setRequest] = useState<RequestInfo>();
+  const [preferred, setPreferred] = useState<number>();
+  const shortcuts = useRef<HTMLDivElement>(null);
   useEffect(() => {
     campaign();
+    const footer = document.querySelector("footer");
+    if (!footer || !("IntersectionObserver" in window)) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      shortcuts.current?.toggleAttribute("data-footer", entry.isIntersecting);
+    });
+    observer.observe(footer);
+    return () => observer.disconnect();
   }, []);
   const open: Open = (intent = 0, home, plan) =>
-    setRequest({ intent, home, plan });
+    setRequest({ intent, home: home ?? (plan ? undefined : preferred), plan });
   return (
     <Connected.Provider value={enabled}>
       <Enquiry.Provider value={open}>
-        {children}
-        <div className="sticky">
+        <Preference.Provider value={setPreferred}>
+          <PreferredHome.Provider value={preferred}>
+            {children}
+          </PreferredHome.Provider>
+        </Preference.Provider>
+        <div className="sticky" ref={shortcuts}>
           <button onClick={() => open(1)}>Book site visit</button>
-          {partner.phone && <a href={"tel:" + partner.phone}>Call</a>}
-          {partner.whatsapp ? (
-            <WhatsApp />
-          ) : (
-            <button onClick={() => open()}>Enquire now</button>
-          )}
+          <ContactLinks
+            placement="floating"
+            configuration={
+              preferred === undefined ? "" : configNames[preferred]
+            }
+          />
         </div>
         {request && (
           <Dialog
@@ -81,41 +89,63 @@ export function EnquiryProvider({
     </Connected.Provider>
   );
 }
-function WhatsApp() {
+type ContactProps = {
+  placement?: "header" | "menu" | "floating" | "footer" | "form" | "followup";
+  configuration?: string;
+  intent?: number;
+  plan?: string;
+};
+
+export function ContactLinks({
+  placement = "form",
+  configuration = "",
+  intent,
+  plan,
+}: ContactProps) {
+  const short = placement === "floating";
+  const message = [partner.message];
+  if (configuration)
+    message.push("Preferred residence: " + configuration + ".");
+  if (plan) message.push("Requested plan: " + plan + ".");
+  if (configuration && intent === 1)
+    message.push("I'd like to book a private site visit.");
+  if (configuration && intent === 3)
+    message.push("Please include a price breakup.");
+  const href =
+    "https://wa.me/" +
+    partner.whatsapp +
+    "?text=" +
+    encodeURIComponent(message.join(" "));
   return (
-    <a
-      href={
-        "https://wa.me/" +
-        partner.whatsapp +
-        "?text=" +
-        encodeURIComponent(
-          "I’d like details of the 3 and 4 BHK residences at " +
-            name +
-            " from " +
-            price +
-            ".",
-        )
-      }
-      target="_blank"
-      rel="noreferrer"
-    >
-      WhatsApp
-    </a>
-  );
-}
-export function ContactLinks() {
-  return (
-    <div className="partnerLinks">
-      {partner.phone && <a href={"tel:" + partner.phone}>{partner.phone}</a>}
-      {partner.whatsapp && <WhatsApp />}
-      {partner.email && <a href={"mailto:" + partner.email}>{partner.email}</a>}
+    <div className={"partnerLinks contact-" + placement}>
+      <a
+        href={"tel:" + partner.phone}
+        aria-label={"Call " + partner.phoneLabel}
+        title={"Call " + partner.phoneLabel}
+      >
+        <Icon type="phone" />
+        <span>{short ? "Call" : partner.phoneLabel}</span>
+      </a>
+      <a
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={"WhatsApp " + partner.phoneLabel + " (opens in new tab)"}
+        title="WhatsApp"
+      >
+        <Icon type="whatsapp" />
+        <span>{placement==="followup"?"Follow up on WhatsApp":"WhatsApp"}</span>
+      </a>
+      {(placement === "footer" || placement === "form") && partner.email && (
+        <a href={"mailto:" + partner.email}>{partner.email}</a>
+      )}
     </div>
   );
 }
 export function Privacy() {
   return (
     <details className="privacy">
-      <summary>Privacy policy</summary>
+      <summary>Privacy Policy</summary>
       <p>
         {partner.name || "The authorised channel partner"} uses your contact
         information, preferences and campaign source to respond to this enquiry,
@@ -128,61 +158,96 @@ export function Privacy() {
     </details>
   );
 }
+const phoneHelp="Enter a 10-digit Indian mobile number starting with 6, 7, 8 or 9. You can include +91.";
+const leadErrors:Record<string,string>={
+  phone:phoneHelp,
+  consent:"Please confirm your consent to be contacted.",
+  invalid:"Check your name, mobile number, email and residence selection, then try again.",
+  duplicate:"A similar enquiry was just submitted. Please wait a minute before trying again.",
+  changed:"This request has changed. Please review the details before submitting again.",
+  pending:"Your earlier request is still processing. Please wait a few seconds and retry.",
+  rate_limited:"Too many attempts. Please wait one minute before trying again.",
+  unavailable:"Online enquiries are currently unavailable. Please call or use WhatsApp.",
+  unconfirmed:"We couldn’t confirm your enquiry. Your details are still here. Please retry or contact us on WhatsApp.",
+};
+async function retryKey(fields:unknown[]) {
+ const bytes=new TextEncoder().encode(JSON.stringify(fields));
+ const hash=await crypto.subtle.digest("SHA-256",bytes);
+ return "crown:pending:"+Array.from(new Uint8Array(hash),x=>x.toString(16).padStart(2,"0")).join("");
+}
 export function LeadForm({ intent, home, plan }: RequestInfo) {
   const enabled = useContext(Connected);
-  const [chosen, setChosen] = useState(
-    home === undefined ? "" : configNames[home],
-  );
+  const preferred = useContext(PreferredHome);
+  const initial = home ?? (plan ? undefined : preferred);
+  const [manual, setChosen] = useState<string>();
+  const chosen = manual ?? (initial === undefined ? "" : configNames[initial]);
   const [state, setState] = useState<"idle" | "loading" | "success" | "error">(
     "idle",
   );
   const lock = useRef(false);
-  const requestId = useRef("");
+  const receipt = useRef<{key:string;id:string} | null>(null);
+  const [problem,setProblem]=useState("");
   const selected = homes[configNames.indexOf(chosen)];
+  const busy=state==="loading";
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    if (lock.current || !enabled) return;
-    lock.current = true;
-    setState("loading");
+    if(lock.current || !enabled) return;
     const data = Object.fromEntries(new FormData(e.currentTarget));
-    requestId.current ||= crypto.randomUUID();
-    try {
-      const res = await fetch("/api/enquiry", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          ...data,
-          id: requestId.current,
-          intent: intents[intent],
-          plan,
-          campaign: campaign(),
-        }),
-      });
-      if (!res.ok || !(await res.json()).ok) throw Error();
-      setState("success");
-      const w = window as Window & { dataLayer?: unknown[] };
-      (w.dataLayer ??= []).push({
-        event: "generate_lead",
-        lead_type: intents[intent],
-        configuration: chosen,
-      });
-    } catch {
-      lock.current = false;
+    const mobile = indianMobile(String(data.mobile).trim());
+    if (!mobile || data.consent !== "on") {
       setState("error");
+      setProblem(!mobile ? phoneHelp : "Please confirm your consent to be contacted.");
+      return;
+    }
+    lock.current=true;
+    setState("loading");
+    setProblem("");
+    try{
+      // Keep an opaque retry key across remounts and refreshes. No contact details in storage.
+      const key=await retryKey([String(data.fullName).trim(),mobile,String(data.email).trim(),chosen,intent,plan]);
+      if (receipt.current?.key !== key) {
+        let id=crypto.randomUUID() as string;
+        try {
+          const pending=JSON.parse(sessionStorage.getItem(key) || "null");
+          if (pending?.expires>Date.now() && typeof pending.id==="string") id=pending.id;
+          sessionStorage.setItem(key,JSON.stringify({id,expires:Date.now()+24*3600000}));
+        }catch{ /* A blocked storage policy still allows in-form retries. */ }
+        receipt.current={key,id};
+      }
+      const response=await fetch("/api/enquiry",{
+        method:"POST",headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({...data,mobile,id:receipt.current.id,intent:intents[intent],plan,campaign:campaign(),pageUrl:window.location.href}),
+        signal:AbortSignal.timeout(20000)
+      });
+      const result=await response.json();
+      if (!response.ok || result.ok!==true) {
+        setProblem(leadErrors[result.code] || leadErrors.unconfirmed);
+        setState("error");
+        return;
+      }
+      try{sessionStorage.removeItem(key)}catch{}
+      setState("success");
+      const w=window as Window & {dataLayer?:unknown[]};
+      (w.dataLayer??=[]).push({event:"generate_lead",lead_type:intents[intent],configuration:chosen});
+    }catch{
+      setState("error");
+      setProblem(leadErrors.unconfirmed);
+    }finally{
+      lock.current=false;
     }
   }
-  if (state === "success")
-    return (
-      <div role="status">
-        <h3>Thank you for your enquiry.</h3>
-        <p>
-          The channel partner has received your request and will contact you.
-          Site visits are confirmed separately.
-        </p>
+  if(state==="success") return (
+    <div className="leadSuccess">
+      <div role="status" aria-live="polite">
+        <i aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4"><path d="m4 12 5 5L20 6" /></svg></i>
+        <h3>Thank you for your interest in Crown at Aquaview.</h3>
+        <p>Our team will contact you shortly.</p>
       </div>
-    );
+      <ContactLinks placement="followup" configuration={chosen} intent={intent} plan={plan}/>
+    </div>
+  );
   return (
-    <form onSubmit={submit} className="lead">
+    <form onSubmit={submit} className="lead" aria-busy={busy}>
       <p>
         {name} · From {price}
         {selected && selected !== homes[0] && (
@@ -198,10 +263,11 @@ export function LeadForm({ intent, home, plan }: RequestInfo) {
           </>
         )}
       </p>
+      <ContactLinks configuration={chosen} intent={intent} plan={plan} />
       <label>
         Full name
         <input
-          name="fullName"
+          name="fullName" readOnly={busy}
           autoComplete="name"
           required
           minLength={2}
@@ -212,21 +278,21 @@ export function LeadForm({ intent, home, plan }: RequestInfo) {
       <label>
         Mobile number
         <input
-          name="mobile"
+          name="mobile" readOnly={busy}
           type="tel"
           autoComplete="tel"
           inputMode="tel"
           required
-          maxLength={16}
+          maxLength={20}
           placeholder="+91"
-          pattern="[+]?[0-9]{10,15}"
-          title="Enter 10 to 15 digits, optionally starting with +"
+          title={phoneHelp}
+          onInput={e=>{const input=e.currentTarget; input.setCustomValidity(input.value && !indianMobile(input.value.trim())?phoneHelp:"")}}
         />
       </label>
       <label>
         Email address (optional)
         <input
-          name="email"
+          name="email" readOnly={busy}
           type="email"
           maxLength={160}
           pattern=".+@.+[.].+"
@@ -236,7 +302,7 @@ export function LeadForm({ intent, home, plan }: RequestInfo) {
       <label>
         Preferred configuration
         <select
-          name="configuration"
+          name="configuration" disabled={busy}
           value={chosen}
           onChange={(e) => setChosen(e.target.value)}
         >
@@ -255,7 +321,7 @@ export function LeadForm({ intent, home, plan }: RequestInfo) {
         tabIndex={-1}
       />
       <label className="consent">
-        <input name="consent" type="checkbox" required />I agree to be contacted
+        <input name="consent" type="checkbox" required disabled={busy} />I agree to be contacted
         by {partner.name || "the authorised channel partner"} about Crown at
         Aquaview by phone, email or WhatsApp.
       </label>
@@ -263,20 +329,17 @@ export function LeadForm({ intent, home, plan }: RequestInfo) {
       <button className="cta" disabled={!enabled || state === "loading"}>
         {state === "loading"
           ? "Sending…"
-          : intent === 1
+          : state==="error" ? "Retry enquiry" : intent === 1
             ? "Schedule your private visit"
             : intents[intent]}{" "}
         <Icon />
       </button>
       {!enabled && (
-        <p className="notice">Online enquiries are currently unavailable.</p>
-      )}
-      {state === "error" && (
-        <p role="alert">
-          We couldn’t confirm delivery. Please check your details and try again.
+        <p className="notice">
+          Online enquiries are currently unavailable. Please call or use WhatsApp.
         </p>
       )}
-      <ContactLinks />
+      {state==="error" && <p role="alert">{problem}</p>}
     </form>
   );
 }
