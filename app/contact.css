@@ -544,3 +544,5 @@ footer .end {
 .lead[aria-busy=true] .cta{cursor:progress}
 .lead [role=alert]{border-left:2px solid var(--gold);padding-left:12px;color:#762e24}
 
+.leadDialog .autoIntro{margin:-4px 0 18px;max-width:42ch;font-size:14px;line-height:1.55;opacity:.82}
+.leadSuccess .redirectNote{margin-top:10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}

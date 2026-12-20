@@ -11,7 +11,8 @@ import { campaignFields, indianMobile } from "@/data/enquiry";
 import { partner } from "@/data/partner";
 import { configNames, intents, price, name, homes } from "@/data/project";
 import { Dialog, Icon, Label } from "./ui";
-type RequestInfo = { intent: number; home?: number; plan?: string };
+type RequestInfo = { intent: number; home?: number; plan?: string; auto?: boolean };
+const autoPopupKey = "crown:auto-popup";
 type Open = (intent?: number, home?: number, plan?: string) => void;
 const Enquiry = createContext<Open>(() => {});
 const PreferredHome = createContext<number | undefined>(undefined);
@@ -55,6 +56,21 @@ export function EnquiryProvider({
     observer.observe(footer);
     return () => observer.disconnect();
   }, []);
+  useEffect(() => {
+    if (!enabled) return;
+    try {
+      if (sessionStorage.getItem(autoPopupKey)) return;
+    } catch {}
+    const timer = setTimeout(() => {
+      // Don't interrupt a visitor who already has a dialog open.
+      if (document.querySelector("dialog[open]")) return;
+      try {
+        sessionStorage.setItem(autoPopupKey, "1");
+      } catch {}
+      setRequest((current) => current ?? { intent: 0, auto: true });
+    }, 8000);
+    return () => clearTimeout(timer);
+  }, [enabled]);
   const open: Open = (intent = 0, home, plan) =>
     setRequest({ intent, home: home ?? (plan ? undefined : preferred), plan });
   return (
@@ -81,7 +97,17 @@ export function EnquiryProvider({
             kind="leadDialog"
           >
             <Label>{name}</Label>
-            <h2>{intents[request.intent]}</h2>
+            <h2>
+              {request.auto
+                ? "Get pricing & availability"
+                : intents[request.intent]}
+            </h2>
+            {request.auto && (
+              <p className="autoIntro">
+                Enter your details and our team will share the latest prices,
+                floor plans and offers on WhatsApp.
+              </p>
+            )}
             <LeadForm {...request} />
           </Dialog>
         )}
@@ -96,14 +122,14 @@ type ContactProps = {
   plan?: string;
 };
 
-export function ContactLinks({
-  placement = "form",
+export function whatsappLink(
   configuration = "",
-  intent,
-  plan,
-}: ContactProps) {
-  const short = placement === "floating";
+  intent?: number,
+  plan?: string,
+  customer?: string,
+) {
   const message = [partner.message];
+  if (customer) message.push("My name is " + customer + ".");
   if (configuration)
     message.push("Preferred residence: " + configuration + ".");
   if (plan) message.push("Requested plan: " + plan + ".");
@@ -111,11 +137,22 @@ export function ContactLinks({
     message.push("I'd like to book a private site visit.");
   if (configuration && intent === 3)
     message.push("Please include a price breakup.");
-  const href =
+  return (
     "https://wa.me/" +
     partner.whatsapp +
     "?text=" +
-    encodeURIComponent(message.join(" "));
+    encodeURIComponent(message.join(" "))
+  );
+}
+
+export function ContactLinks({
+  placement = "form",
+  configuration = "",
+  intent,
+  plan,
+}: ContactProps) {
+  const short = placement === "floating";
+  const href = whatsappLink(configuration, intent, plan);
   return (
     <div className={"partnerLinks contact-" + placement}>
       <a
@@ -225,8 +262,11 @@ export function LeadForm({ intent, home, plan }: RequestInfo) {
         setState("error");
         return;
       }
-      try{sessionStorage.removeItem(key)}catch{}
+      try{sessionStorage.removeItem(key);sessionStorage.setItem(autoPopupKey,"1")}catch{}
       setState("success");
+      // The lead is saved in Google Sheets; now continue the conversation on WhatsApp.
+      const chat=whatsappLink(chosen,intent,plan,String(data.fullName).trim().replace(/\s+/g," ").slice(0,90));
+      setTimeout(()=>{window.location.href=chat},1800);
       const w=window as Window & {dataLayer?:unknown[]};
       (w.dataLayer??=[]).push({event:"generate_lead",lead_type:intents[intent],configuration:chosen});
     }catch{
@@ -242,6 +282,7 @@ export function LeadForm({ intent, home, plan }: RequestInfo) {
         <i aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4"><path d="m4 12 5 5L20 6" /></svg></i>
         <h3>Thank you for your interest in Crown at Aquaview.</h3>
         <p>Our team will contact you shortly.</p>
+        <p className="redirectNote">Opening WhatsApp…</p>
       </div>
       <ContactLinks placement="followup" configuration={chosen} intent={intent} plan={plan}/>
     </div>
