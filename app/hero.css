@@ -188,6 +188,9 @@ header nav a[aria-current]:after {
   width: min(54vw, 87svh);
   text-align: center;
 }
+.crownDrift {
+  display: block;
+}
 .crownMark {
   display: block;
   overflow: hidden;
@@ -391,6 +394,46 @@ header nav a[aria-current]:after {
 @supports not (mask-image: linear-gradient(black, transparent)) {
   .hero .peak {
     display: none;
+  }
+}
+/* Morya-style: as the page scrolls, the CROWN wordmark sinks behind the towers
+   (.peak is the tower cut-out layered in front of the h1). Reverses on scroll up. */
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .crownDrift {
+      animation: wordmarkSink linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0 80svh;
+    }
+    /* On portrait screens the price details sit under the wordmark: fade them first. */
+    @media (max-aspect-ratio: 1/1) {
+      .heroFacts {
+        animation: factsFade linear both;
+        animation-timeline: scroll(root block);
+        animation-range: 0 22svh;
+      }
+      /* Keep its load-in animation, then fade with scroll. */
+      .hero .aquaview {
+        animation:
+          inscription 800ms 800ms cubic-bezier(0.18, 0.68, 0.25, 1) backwards,
+          factsFade linear both;
+        animation-timeline: auto, scroll(root block);
+        animation-range: normal, 0 22svh;
+      }
+      @keyframes factsFade {
+        to {
+          opacity: 0;
+        }
+      }
+    }
+    @keyframes wordmarkSink {
+      from {
+        transform: translate3d(0, 0, 0);
+      }
+      to {
+        transform: translate3d(0, 46svh, 0);
+      }
+    }
   }
 }
 @keyframes establish {

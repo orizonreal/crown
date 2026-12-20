@@ -69,6 +69,38 @@ export default function Hero({ watch }: { watch: () => void }) {
       window.removeEventListener("resize", read);
     };
   }, []);
+  useEffect(() => {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (
+      typeof CSS !== "undefined" &&
+      CSS.supports?.("animation-timeline", "scroll()")
+    )
+      return;
+    const wordmark = document.querySelector<HTMLElement>(".crownDrift");
+    const facts = document.querySelectorAll<HTMLElement>(".heroFacts, .hero .aquaview");
+    const portrait = matchMedia("(max-aspect-ratio: 1/1)");
+    if (!wordmark) return;
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const t = Math.min(1, Math.max(0, scrollY / (innerHeight * 0.8)));
+      wordmark.style.transform =
+        "translate3d(0," + (t * innerHeight * 0.46).toFixed(1) + "px,0)";
+      const fade = portrait.matches
+        ? String(Math.max(0, 1 - scrollY / (innerHeight * 0.22)))
+        : "";
+      facts.forEach((el) => (el.style.opacity = fade));
+    };
+    const onScroll = () => {
+      if (!raf) raf = requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      if (raf) cancelAnimationFrame(raf);
+    };
+  }, []);
   return (
     <>
       <header className={solid ? "solid" : ""}>
@@ -122,14 +154,16 @@ export default function Hero({ watch }: { watch: () => void }) {
           />
           <h1 aria-label={name}>
             <span className="aquaview">At Aquaview</span>
-            <span className="crownMark">
-              <img
-                src="/media/footerimg.svg"
-                alt="Crown at Aquaview"
-                width="393"
-                height="103"
-                fetchPriority="high"
-              />
+            <span className="crownDrift">
+              <span className="crownMark">
+                <img
+                  src="/media/footerimg.svg"
+                  alt="Crown at Aquaview"
+                  width="393"
+                  height="103"
+                  fetchPriority="high"
+                />
+              </span>
             </span>
           </h1>
           <Photo
