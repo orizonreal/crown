@@ -9,7 +9,7 @@ import {
 } from "react";
 import { campaignFields, indianMobile } from "@/data/enquiry";
 import { partner } from "@/data/partner";
-import { configNames, intents, price, name, homes } from "@/data/project";
+import { configNames, intents, name, homes } from "@/data/project";
 import { Dialog, Icon, Label } from "./ui";
 type RequestInfo = { intent: number; home?: number; plan?: string; auto?: boolean };
 const autoPopupKey = "crown:auto-popup";
@@ -289,21 +289,15 @@ export function LeadForm({ intent, home, plan }: RequestInfo) {
   );
   return (
     <form onSubmit={submit} className="lead" aria-busy={busy}>
-      <p>
-        {name} · From {price}
-        {selected && selected !== homes[0] && (
-          <>
-            <br />
-            Selected residence from ₹{selected.price} Cr*
-          </>
-        )}
-        {plan && (
-          <>
-            <br />
-            {plan}
-          </>
-        )}
-      </p>
+      {((selected && selected !== homes[0]) || plan) && (
+        <p>
+          {selected && selected !== homes[0] && (
+            <>Selected residence from ₹{selected.price} Cr*</>
+          )}
+          {selected && selected !== homes[0] && plan && <br />}
+          {plan}
+        </p>
+      )}
       <ContactLinks configuration={chosen} intent={intent} plan={plan} />
       <label>
         Full name

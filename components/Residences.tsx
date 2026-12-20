@@ -65,11 +65,8 @@ export function Residences({ choose }: { choose: (page: number) => void }) {
             <div className="photoBar">
               <small>
                 {layout
-                  ? h.tower +
-                    " · Type " +
-                    (index === 1 ? "B" : "A") +
-                    " example"
-                  : "Artist’s impression"}
+                  ? h.tower + " · Type " + (index === 1 ? "B" : "A")
+                  : ""}
               </small>
               <button onClick={() => setLayout((v) => !v)}>
                 {layout ? "See interior" : "See 3D layout"}{" "}
@@ -122,8 +119,7 @@ export function Residences({ choose }: { choose: (page: number) => void }) {
           </div>
         </div>
         <small>
-          *Indicative starting prices. Availability, final charges and areas
-          depend on the chosen unit. Confirm with the channel partner.
+          *Indicative prices, subject to availability.
         </small>
         <details className="specs">
           <summary>Apartment specifications</summary>
@@ -242,13 +238,6 @@ export function Plans({
             </i>
           </button>
           <div>
-            <p className="eyebrow">
-              {page === 4
-                ? "Master plan"
-                : home === undefined
-                  ? "Project reference"
-                  : "Offered configuration"}
-            </p>
             <h3 key={p.tower}>
               {page === 4 ? "The site" : "Tower " + p.tower}
             </h3>
@@ -281,10 +270,10 @@ export function Plans({
             )}
             <p>
               {page === 4
-                ? "Locate the five towers, gardens and driveways. Current offers are limited to T2 and T4."
+                ? "Five towers, gardens and driveways."
                 : home === undefined
-                  ? "Reference drawing only. This sheet may show areas or units outside the current offer."
-                  : "Illustrative unit plan. Confirm the floor, terrace and final areas for your chosen home."}
+                  ? "Reference drawing."
+                  : "Illustrative unit plan."}
             </p>
             <button
               className="cta"

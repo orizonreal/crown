@@ -56,7 +56,7 @@ export function Club({ show }: { show: Show }) {
   const collection = scenes[category],
     group = amenities[category];
   const slides = collection.map(([id, title]) => ({ id, title }));
-  const [photo, label, caption] = collection[current];
+  const [photo, label] = collection[current];
   const categories = amenities.map((g) => g.title);
   const step = (by: number) =>
     setCurrent((i) => (i + by + collection.length) % collection.length);
@@ -119,7 +119,6 @@ export function Club({ show }: { show: Show }) {
           <figcaption>
             <div aria-live="polite">
               <h3 key={photo}>{label}</h3>
-              <p key={caption}>{caption}</p>
             </div>
             <Arrows step={step} count={collection.length} index={current} />
           </figcaption>

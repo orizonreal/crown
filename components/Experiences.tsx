@@ -8,7 +8,7 @@ import {
   directions,
   map,
 } from "@/data/project";
-import { Label, Photo, Tabs, Icon, Arrows } from "./ui";
+import { Photo, Tabs, Icon, Arrows } from "./ui";
 import { Club } from "./Club";
 import { videos } from "@/data/editorial.json";
 import type { Show } from "./Viewer";
@@ -89,7 +89,7 @@ export function Gallery({ show }: { show: Show }) {
         ))}
       </div>
       <div className="galleryEnd">
-        <small>Artist’s impressions. Views vary by residence.</small>
+        <span />
         <div className="arrows">
           <button
             aria-label="Previous gallery views"
@@ -176,7 +176,6 @@ export function Connectivity({ show }: { show: Show }) {
     <section className="pad" id="location">
       <div className="wrap split">
         <div>
-          <Label>Mahisbathan, Kolkata</Label>
           <h2>
             Just off <em>Sector V</em>
           </h2>
@@ -203,7 +202,6 @@ export function Connectivity({ show }: { show: Show }) {
               </dl>
             </details>
           ))}
-          <small>Approximate distances published by the project.</small>
         </div>
         <div className="mapArea">
           <Tabs

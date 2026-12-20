@@ -2,7 +2,7 @@
 import { useState, useEffect } from "react";
 import { faq, rera, registry, name, location, films } from "@/data/project";
 import { partner } from "@/data/partner";
-import { Label, Photo, Icon, Logo, Dialog } from "./ui";
+import { Photo, Icon, Logo, Dialog } from "./ui";
 import {
   EnquiryProvider,
   LeadForm,
@@ -35,7 +35,6 @@ function Overview() {
             />
           </div>
           <div>
-            <Label>Crown at Aquaview</Label>
             <h2>
               <span>An address</span> <em>by the water</em>
             </h2>
@@ -71,14 +70,9 @@ function Overview() {
           alt="Aerial view across the waterways and greenery of the East Kolkata Wetlands"
         />
         <div>
-          <Label>The outlook</Label>
           <h2>
             East Kolkata <em>Wetlands</em>
           </h2>
-
-          <small>
-            Illustrative view. Outlook varies by floor and orientation.
-          </small>
         </div>
       </section>
     </>
@@ -97,15 +91,9 @@ function Architecture() {
           Architecture <em>&amp; landscape</em>
         </h2>
         <h3>Sanon &amp; Sen Associates</h3>
-        <p>
-          The architects looked to the wetlands for the soft curves that trace
-          Crown’s roofline.
-        </p>
+        <p>Architecture shaped by the curves of the wetlands.</p>
         <h3>PLA Studio</h3>
-        <p>
-          The landscape designers linked areas for play, exercise and rest with
-          shaded paths and a raised walkway.
-        </p>
+        <p>Landscape with shaded paths and a raised walkway.</p>
       </div>
     </section>
   );
@@ -120,10 +108,6 @@ function Footer() {
             <h2>
               Visit <em>Crown</em>
             </h2>
-            <p>
-              Compare T2 and T4 layouts and ask about the view from your
-              preferred floor.
-            </p>
             <Photo
               id="arrival"
               sizes="(max-width: 800px) 100vw, 54vw"
