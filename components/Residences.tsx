@@ -78,9 +78,6 @@ export function Residences({ choose }: { choose: (page: number) => void }) {
             </div>
           </div>
           <div className="resData" aria-live="polite">
-            <p className="eyebrow">
-              Tower {h.tower} &nbsp; / &nbsp; {h.baths} toilets
-            </p>
             <h3>
               {h.bhk} BHK <em>Residence</em>
             </h3>
@@ -120,9 +117,6 @@ export function Residences({ choose }: { choose: (page: number) => void }) {
             <div className="actions">
               <button className="textLink" onClick={() => enquire(3, index)}>
                 Request price breakup
-              </button>
-              <button className="textLink" onClick={() => enquire(1, index)}>
-                Book site visit
               </button>
             </div>
           </div>
@@ -224,9 +218,7 @@ export function Plans({
         <Tabs
           label="Tower"
           annotation={(t) =>
-            t === "Master plan" ? null : (
-              <span>{t === "T2" || t === "T4" ? "On offer" : "Reference"}</span>
-            )
+            t === "T2" || t === "T4" ? <span>On offer</span> : null
           }
           items={towers}
           active={p.tower}

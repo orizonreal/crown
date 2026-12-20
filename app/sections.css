@@ -1227,3 +1227,19 @@ section.faq summary {
     font-size: 11px;
   }
 }
+
+/* Clean-up: keep month tabs on one swipeable row on phones. */
+@media (max-width: 800px) {
+  #updates .tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  #updates .tabs::-webkit-scrollbar {
+    display: none;
+  }
+  #updates .tabs button {
+    flex: none;
+    white-space: nowrap;
+  }
+}

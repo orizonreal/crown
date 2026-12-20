@@ -44,10 +44,6 @@ function Overview() {
               Mahisbathan. Four G+29 towers and one G+30 tower share 50,000 sq.
               ft. of landscaped grounds.
             </p>
-            <p>
-              Explore three-bedroom residences in T2 and four-bedroom residences
-              in T4.
-            </p>
             <button className="textLink" onClick={() => enquire(2)}>
               Request brochure <Icon type="save" />
             </button>

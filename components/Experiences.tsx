@@ -22,9 +22,8 @@ export function Amenities({ show }: { show: Show }) {
             From garden trail <em>to treetops</em>
           </h2>
           <p>
-            Walk among the trees or take the garden trail to the meditation
-            court. The 50,000 sq. ft. landscape by international practice PLA
-            Studio draws on the waterways of the East Kolkata Wetlands.
+            Garden trails, a treetop walk and a meditation court across
+            50,000 sq. ft. of landscape by PLA Studio.
           </p>
           <a href="#gallery" className="textLink">
             Explore the gallery <Icon type="down" />
