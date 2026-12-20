@@ -182,7 +182,7 @@ header nav a[aria-current]:after {
 
 .hero .scene h1 {
   position: absolute;
-  bottom: 75.5%;
+  bottom: 85%;
   left: 50%;
   translate: -50% 0;
   width: min(54vw, 87svh);
@@ -673,7 +673,7 @@ header nav a[aria-current]:after {
     top: 18%;
   }
   .hero .scene h1 {
-    bottom: 79%;
+    bottom: 89%;
     width: min(47vw, 78svh);
   }
 }
