@@ -2,7 +2,7 @@
 import { useState, useEffect } from "react";
 import { faq, rera, registry, name, location, films } from "@/data/project";
 import { partner } from "@/data/partner";
-import { Photo, Icon, Logo, Dialog } from "./ui";
+import { Photo, Icon, Logo, Dialog, Developers } from "./ui";
 import {
   EnquiryProvider,
   LeadForm,
@@ -141,6 +141,7 @@ function Footer() {
             <div className="footBrand">
               <Logo />
               <p>{location.replace("Sector V", "Sector\u00a0V")}</p>
+              <Developers />
             </div>
             <nav aria-label="Footer">
               <h3>Quick links</h3>

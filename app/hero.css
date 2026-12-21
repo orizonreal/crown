@@ -704,3 +704,61 @@ header nav a[aria-current]:after {
     font-size: 9px;
   }
 }
+
+/* Developer logos: Sugam | Diamond Group | Purti Homes */
+.developers {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.developers img {
+  display: block;
+  width: auto;
+  height: 34px;
+}
+.developers img + img {
+  padding-left: 18px;
+  border-left: 1px solid rgb(255 255 255 / 0.38);
+  box-sizing: content-box;
+}
+.developers img:last-child {
+  height: 18px;
+  padding-block: 8px;
+}
+header .headerDevelopers {
+  margin-right: auto;
+  margin-left: 22px;
+  padding-left: 26px;
+  border-left: 1px solid rgb(255 255 255 / 0.38);
+}
+header.solid .headerDevelopers {
+  display: none;
+}
+@media (max-width: 1100px) {
+  header .headerDevelopers {
+    display: none;
+  }
+}
+.footBrand .developers {
+  margin-top: 22px;
+  gap: 12px;
+  flex-basis: 100%;
+}
+.footBrand .developers img {
+  height: 24px;
+}
+.footBrand .developers img + img {
+  padding-left: 12px;
+}
+.footBrand .developers img:last-child {
+  height: 13px;
+  padding-block: 5.5px;
+}
+@media (max-width: 800px) {
+  .footBrand {
+    flex-wrap: wrap;
+  }
+  .footBrand .developers {
+    margin-top: 6px;
+  }
+}

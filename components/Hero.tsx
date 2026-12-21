@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { nav, price, location, name } from "@/data/project";
-import { Photo, Icon, Logo, Dialog } from "./ui";
+import { Photo, Icon, Logo, Dialog, Developers } from "./ui";
 import { ContactLinks, useEnquiry } from "./Lead";
 
 export function Links({
@@ -116,6 +116,7 @@ export default function Hero({ watch }: { watch: () => void }) {
           </span>
           Menu
         </button>
+        <Developers className="headerDevelopers" />
         <Logo />
         <nav aria-label="Main">
           <Links active={active} />

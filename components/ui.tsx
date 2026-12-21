@@ -63,6 +63,16 @@ export function Photo({
     />
   );
 }
+// Project developers: Sugam, Diamond Group and Purti Homes (white artwork).
+export function Developers({ className = "" }: { className?: string }) {
+  return (
+    <div className={"developers " + className} role="group" aria-label="Developers">
+      <img src="/media/dev-sugam.png" alt="Sugam" width="78" height="50" />
+      <img src="/media/dev-diamond.svg" alt="Diamond Group" width="77" height="58" />
+      <img src="/media/dev-purti.svg" alt="Purti Homes" width="170" height="19" />
+    </div>
+  );
+}
 export function Logo({ close }: { close?: () => void } = {}) {
   return (
     <a href="#home" className="logo" onClick={close}>
