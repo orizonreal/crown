@@ -263,6 +263,8 @@ export const updates = {
   "December 2025": ["Dec", 8],
 } as const;
 export const faq = {
+  "Who is developing Crown at Aquaview?":
+    "Crown at Aquaview is developed by Sugam Homes, Diamond Group and Purti Homes. The registered promoter is Aarika Construction LLP.",
   "Where is Crown at Aquaview?":
     "Crown is in " +
     location +
@@ -273,6 +275,10 @@ export const faq = {
     "T2 starts at " +
     price +
     " for a 3 BHK with two toilets and ₹2.35 Cr* for a 3 BHK with three toilets. T4 starts at ₹2.75 Cr* for a 4 BHK. Prices and availability are subject to confirmation.",
+  "What is the carpet area of the 3 BHK and 4 BHK homes?":
+    "The T2 3 BHK with two toilets has a carpet area of about 981 sq. ft. (1,572–1,601 sq. ft. super built-up), and the T2 3 BHK with three toilets about 1,151 sq. ft. (1,815–1,843 sq. ft. super built-up). The T4 4 BHK has a carpet area of about 1,325–1,411 sq. ft. (2,100–2,269 sq. ft. super built-up). Final areas depend on the unit.",
+  "How far is Crown at Aquaview from Sector V, New Town and the airport?":
+    "Salt Lake Sector V Metro is about 3.5 km away, Axis Mall about 2.5 km, Central Park Metro about 5.1 km, Tata Medical Centre about 4 km and NSC Bose International Airport about 12.9 km.",
   "Are parking and taxes included?":
     "The quoted starting prices include GST, EDC and one parking space for T2 or two for T4. Ask for a unit-specific breakdown before booking.",
   "Is the terrace included in the carpet area?":

@@ -1,28 +1,21 @@
-import { partner } from "./partner";
-import { leadConfig } from "./lead-config";
+// The official public address. Search engines, canonical links, the sitemap,
+// structured data and social previews all point here.
+export const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://www.sugam-crown.in"
+).replace(/\/+$/, "");
+
+// Indexing is on for the live production site only. Vercel preview builds and
+// local builds stay "noindex". Set ENABLE_INDEXING=false to switch it off.
 export function publicationOrigin() {
-  const endpoint = leadConfig()?.endpoint;
-  if (
-    !partner.domain ||
-    !endpoint ||
-    process.env.ENABLE_INDEXING !== "true" ||
-    process.env.NODE_ENV !== "production"
-  )
-    return undefined;
+  if (process.env.ENABLE_INDEXING === "false") return undefined;
+  if (process.env.NODE_ENV !== "production") return undefined;
   if (process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production")
     return undefined;
+  if (!process.env.VERCEL && process.env.ENABLE_INDEXING !== "true")
+    return undefined;
   try {
-    const origin = new URL(partner.domain),
-      hook = new URL(endpoint);
-    if (
-      origin.protocol !== "https:" ||
-      hook.protocol !== "https:" ||
-      origin.origin !== partner.domain ||
-      !partner.name
-    )
-      return undefined;
-    if (!partner.email && !partner.phone && !partner.whatsapp) return undefined;
-    return origin.origin;
+    const origin = new URL(siteUrl);
+    return origin.protocol === "https:" ? origin.origin : undefined;
   } catch {
     return undefined;
   }
