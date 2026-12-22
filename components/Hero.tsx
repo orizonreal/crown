@@ -153,7 +153,11 @@ export default function Hero({ watch }: { watch: () => void }) {
             sizes="(max-aspect-ratio: 1/1) max(100vw, 86svh, 548px), max(100vw, 154svh, 945px)"
             alt="Crown at Aquaview towers with a curving, illuminated skyline at twilight"
           />
-          <h1 aria-label={name}>
+          <h1 aria-label={name + ": luxury 3 & 4 BHK flats near Sector V, Kolkata"}>
+            <span className="srOnly">
+              Crown at Aquaview by Sugam: luxury 3 &amp; 4 BHK flats near Salt
+              Lake Sector V, Kolkata
+            </span>
             <span className="aquaview">At Aquaview</span>
             <span className="crownDrift">
               <span className="crownMark">
@@ -170,6 +174,7 @@ export default function Hero({ watch }: { watch: () => void }) {
           <Photo
             id="hero"
             className="peak"
+            alt="Crown at Aquaview towers with the illuminated Sky Club roofline"
             priority
             sizes="(max-aspect-ratio: 1/1) max(100vw, 86svh, 548px), max(100vw, 154svh, 945px)"
           />

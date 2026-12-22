@@ -124,7 +124,7 @@ export default function Page() {
         "@type": "WebPage",
         "@id": home + "#webpage",
         url: home,
-        name: name + " by Sugam | 3 & 4 BHK Flats, Sector V Kolkata",
+        name: name + " by Sugam | 3 & 4 BHK Flats, Kolkata",
         isPartOf: { "@id": home + "#website" },
         about: { "@id": home + "#project" },
         mainEntity: { "@id": home + "#listing" },

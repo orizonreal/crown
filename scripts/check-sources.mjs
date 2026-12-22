@@ -3,7 +3,7 @@ import fs from "node:fs";
 import { load } from "cheerio";
 const b = await chromium.launch({ channel: "chrome" });
 const page = await b.newPage({ viewport: { width: 1536, height: 864 } });
-await page.goto("https://crown-livid.vercel.app/", {
+await page.goto("https://www.sugam-crown.in/", {
   waitUntil: "domcontentloaded",
 });
 console.log(await page.title());

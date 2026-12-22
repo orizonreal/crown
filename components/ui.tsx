@@ -67,16 +67,24 @@ export function Photo({
 export function Developers({ className = "" }: { className?: string }) {
   return (
     <div className={"developers " + className} role="group" aria-label="Developers">
-      <img src="/media/dev-sugam.png" alt="Sugam" width="78" height="50" />
-      <img src="/media/dev-diamond.svg" alt="Diamond Group" width="77" height="58" />
-      <img src="/media/dev-purti.svg" alt="Purti Homes" width="170" height="19" />
+      <img
+        src="/media/dev-sugam.png"
+        srcSet="/media/dev-sugam.png 1x, /media/dev-sugam@2x.png 2x"
+        alt="Sugam Homes"
+        width="38"
+        height="24"
+      />
+      <i aria-hidden="true" />
+      <img src="/media/dev-diamond.svg" alt="Diamond Group" width="32" height="24" />
+      <i aria-hidden="true" />
+      <img src="/media/dev-purti.svg" alt="Purti Homes" width="107" height="12" />
     </div>
   );
 }
 export function Logo({ close }: { close?: () => void } = {}) {
   return (
     <a href="#home" className="logo" onClick={close}>
-      <img width="393" height="103" src="/media/footerimg.svg" alt={name} />
+      <img width="180" height="47" src="/media/logo.svg" alt={name} />
     </a>
   );
 }

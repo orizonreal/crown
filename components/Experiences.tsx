@@ -114,7 +114,7 @@ export function Cinema({ watch }: { watch: (i: number) => void }) {
         <Photo
           key={photo}
           id={photo}
-          alt=""
+          alt={"Crown at Aquaview film: " + title}
           sizes="(max-width:800px) 120vw,100vw"
         />
         <div>
@@ -140,11 +140,13 @@ export function Cinema({ watch }: { watch: (i: number) => void }) {
               onClick={() => setFilm(i)}
             >
               <img
-                src={"/media/" + id + ".jpg"}
-                alt=""
+                src={"/media/" + id + "-thumb.jpg"}
+                srcSet={"/media/" + id + "-thumb.jpg 240w, /media/" + id + ".jpg 480w"}
+                sizes="(max-width: 800px) 110px, 120px"
+                alt={"Video: " + t}
                 loading="lazy"
-                width="480"
-                height="360"
+                width="240"
+                height="135"
               />
               <span>{t}</span>
             </button>

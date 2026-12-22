@@ -713,17 +713,18 @@ header nav a[aria-current]:after {
 }
 .developers img {
   display: block;
+  flex: none;
   width: auto;
   height: 34px;
 }
-.developers img + img {
-  padding-left: 18px;
-  border-left: 1px solid rgb(255 255 255 / 0.38);
-  box-sizing: content-box;
+.developers i {
+  flex: none;
+  width: 1px;
+  align-self: stretch;
+  background: rgb(255 255 255 / 0.38);
 }
-.developers img:last-child {
+.developers img:last-of-type {
   height: 18px;
-  padding-block: 8px;
 }
 header .headerDevelopers {
   margin-right: auto;
@@ -747,12 +748,8 @@ header.solid .headerDevelopers {
 .footBrand .developers img {
   height: 24px;
 }
-.footBrand .developers img + img {
-  padding-left: 12px;
-}
-.footBrand .developers img:last-child {
+.footBrand .developers img:last-of-type {
   height: 13px;
-  padding-block: 5.5px;
 }
 @media (max-width: 800px) {
   .footBrand {
@@ -796,12 +793,8 @@ header.solid .headerBtn {
   header.solid .headerDevelopers img {
     height: 19px;
   }
-  header.solid .headerDevelopers img + img {
-    padding-left: 8px;
-  }
-  header.solid .headerDevelopers img:last-child {
+  header.solid .headerDevelopers img:last-of-type {
     height: 9.5px;
-    padding-block: 4.75px;
   }
 }
 /* Smaller laptops and tablets: menu button, CROWN on the left,
@@ -830,13 +823,11 @@ header.solid .headerDevelopers img {
   filter: brightness(0) saturate(100%) invert(15%) sepia(14%) saturate(1698%)
     hue-rotate(135deg);
 }
-header.solid .headerDevelopers img + img {
-  padding-left: 10px;
-  border-left-color: rgb(9 41 50 / 0.25);
+header.solid .headerDevelopers i {
+  background: rgb(9 41 50 / 0.25);
 }
-header.solid .headerDevelopers img:last-child {
+header.solid .headerDevelopers img:last-of-type {
   height: 11px;
-  padding-block: 5.5px;
 }
 /* Mobile navigation bar: developer logos replace the CROWN logo (as on the official site). */
 @media (max-width: 760px), (max-aspect-ratio: 1/1) {
@@ -856,21 +847,17 @@ header.solid .headerDevelopers img:last-child {
     flex: none;
     height: 22px;
   }
-  header .headerDevelopers img + img,
-  header.solid .headerDevelopers img + img {
-    padding-left: 9px;
-  }
-  header .headerDevelopers img:last-child,
-  header.solid .headerDevelopers img:last-child {
+  header .headerDevelopers i,
+  header .headerDevelopers img:last-of-type,
+  header.solid .headerDevelopers img:last-of-type {
     height: 11px;
-    padding-block: 5.5px;
   }
   header.solid .headerDevelopers img {
     filter: brightness(0) saturate(100%) invert(15%) sepia(14%) saturate(1698%)
       hue-rotate(135deg);
   }
-  header.solid .headerDevelopers img + img {
-    border-left-color: rgb(9 41 50 / 0.25);
+  header.solid .headerDevelopers i {
+    background: rgb(9 41 50 / 0.25);
   }
   header.solid .logo {
     display: none;
@@ -914,14 +901,10 @@ header.solid .headerDevelopers img:last-child {
   header.solid .headerDevelopers img {
     height: 19px;
   }
-  header .headerDevelopers img + img,
-  header.solid .headerDevelopers img + img {
-    padding-left: 7px;
-  }
-  header .headerDevelopers img:last-child,
-  header.solid .headerDevelopers img:last-child {
+  header .headerDevelopers i,
+  header .headerDevelopers img:last-of-type,
+  header.solid .headerDevelopers img:last-of-type {
     height: 9.5px;
-    padding-block: 4.75px;
   }
 }
 
@@ -964,11 +947,7 @@ header.solid .headerDevelopers img:last-child {
   html header .headerDevelopers img {
     height: 20px;
   }
-  html header .headerDevelopers img + img {
-    padding-left: 7px;
-  }
-  html header .headerDevelopers img:last-child {
+  html header .headerDevelopers img:last-of-type {
     height: 10px;
-    padding-block: 5px;
   }
 }

@@ -13,7 +13,7 @@ const manrope = localFont({
   variable: "--manrope",
   display: "swap",
 });
-const title = name + " by Sugam | 3 & 4 BHK Flats, Sector V Kolkata";
+const title = name + " by Sugam | 3 & 4 BHK Flats, Kolkata";
 const description =
   "Luxury 3 & 4 BHK flats at Crown at Aquaview by Sugam, near Salt Lake Sector V, Kolkata. From " +
   price +

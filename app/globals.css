@@ -539,3 +539,55 @@ footer a {
     --header: 72px;
   }
 }
+
+/* Text for search engines and screen readers, not shown on screen. */
+.srOnly {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Custom 404 page */
+.notFound {
+  min-height: 100svh;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 18px;
+  padding: 48px 6vw;
+  text-align: center;
+  background: #0b2a36;
+  color: #fffdf8;
+}
+.notFound h1 {
+  font: 400 clamp(38px, 6vw, 72px) / 1.05 var(--serif);
+  margin: 0;
+}
+.notFound > p:not(.label) {
+  max-width: 46ch;
+  line-height: 1.6;
+  opacity: 0.85;
+}
+.notFoundLogo img {
+  width: 180px;
+  height: auto;
+  margin-bottom: 18px;
+}
+.notFound nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 22px;
+  margin-top: 18px;
+}
+.notFound nav a {
+  padding: 12px 0;
+  font-size: 14px;
+  border-bottom: 1px solid rgb(255 255 255 / 0.3);
+}
