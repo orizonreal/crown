@@ -122,6 +122,11 @@ type ContactProps = {
   plan?: string;
 };
 
+// Analytics: call and WhatsApp clicks go to the Google tag data layer (no personal data).
+function track(event: string, placement: string, configuration: string) {
+  const w = window as Window & { dataLayer?: unknown[] };
+  (w.dataLayer ??= []).push({ event, placement, configuration });
+}
 export function whatsappLink(
   configuration = "",
   intent?: number,
@@ -157,6 +162,7 @@ export function ContactLinks({
     <div className={"partnerLinks contact-" + placement}>
       <a
         href={"tel:" + partner.phone}
+        onClick={() => track("click_call", placement, configuration)}
         aria-label={"Call " + partner.phoneLabel}
         title={"Call " + partner.phoneLabel}
       >
@@ -165,6 +171,7 @@ export function ContactLinks({
       </a>
       <a
         href={href}
+        onClick={() => track("click_whatsapp", placement, configuration)}
         target="_blank"
         rel="noopener noreferrer"
         aria-label={"WhatsApp " + partner.phoneLabel + " (opens in new tab)"}

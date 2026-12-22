@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import Script from "next/script";
 import "@fontsource/cormorant-garamond/latin-400.css";
 import "@fontsource/cormorant-garamond/latin-400-italic.css";
 import "@fontsource/cormorant-garamond/latin-500.css";
@@ -98,10 +99,26 @@ export const metadata: Metadata = {
     ...(domain ? { images: [domain + "/share.jpg"] } : {}),
   },
 };
+// Google tag (Analytics via Google Tag Manager). Loads on the live site only.
+const googleTag = process.env.NEXT_PUBLIC_GTM_ID?.trim() || "GTM-N54RQ4NS";
 export default function Root({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-IN" className={manrope.variable}>
       <head>
+        {domain && /^G(TM)?-[A-Z0-9]+$/.test(googleTag) && (
+          <>
+            <Script
+              id="google-tag"
+              strategy="afterInteractive"
+              src={"https://www.googletagmanager.com/gtm.js?id=" + googleTag}
+            />
+            <Script id="google-tag-init" strategy="afterInteractive">
+              {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+            </Script>
+          </>
+        )}
         <link
           rel="preload"
           as="image"
